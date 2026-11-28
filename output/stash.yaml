@@ -3,86 +3,100 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: SG
-  type: ss
-  server: 45.77.170.234
-  port: 9443
-  cipher: 2022-blake3-aes-128-gcm
-  password: OzBviDR7xPkOMv24xwouYQ==:vnkLoKGWxu6RHEPSCrAaxw==
-  udp: true
-- name: 🇭🇰HK_86|76KB/s|R002-260618
+- name: 🇭🇰HK_93|115KB/s|R002-260618
   type: ss
   server: 27.124.5.86
   port: 8388
   cipher: 2022-blake3-aes-256-gcm
   password: j4DddfVh3zON1s3Wfbmdn2WWhLCWAaOJyKqdeKvxh4A=
   udp: true
-- name: 🇹🇷 Турция | [KP]
-  type: ss
-  server: 2.144.31.62
-  port: 43123
-  cipher: 2022-blake3-aes-256-gcm
-  password: mnW7Q5HYqXgnLQO9UbBa/Hyk497TaOfQ8bTocv4HuG8=:pHotuRcxo5MS3H8GjY5f5pm3uDbzb8gMqYpr1HOWWug=
-  udp: true
-- name: 🇸🇬SG_36|753KB/s|B007-260618
+- name: 🇸🇬SG_34|1.0MB/s|B007-260618
   type: ss
   server: 129.150.59.74
   port: 14384
   cipher: 2022-blake3-aes-256-gcm
   password: sUR6Ny8Y6PSvHhl/DUxconwxg6VZyFdsdfaVCvEatJo=:7bTEhHgpErKiRjE1ega+H6pcpJsNLFB0CjQseujAHrA=
   udp: true
-- name: 🇩🇪DE_54|9.1MB/s|S004-260618
+- name: 🇩🇪DE_60|8.7MB/s|S004-260618
   type: ss
   server: 47.245.173.25
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
-- name: 🇩🇪DE_52|7.0MB/s|M003-260806
+- name: 🇩🇪DE_59|4.5MB/s|M003-260806
   type: ss
   server: 47.245.174.67
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
-- name: 🇩🇪DE_51|8.3MB/s|B007-260618
+- name: 🇩🇪 Германия | [KP]
+  type: ss
+  server: 47.254.143.169
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: 🇩🇪 Германия | [KP] [2]
+  type: ss
+  server: 47.254.170.95
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: ProxyRift 058
+  type: ss
+  server: 47.254.171.1
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: 🇩🇪DE_57|9.5MB/s|B007-260618
   type: ss
   server: 47.254.175.2
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
-- name: 🇩🇪DE_47|3.8MB/s|B007-260618
+- name: 🇩🇪DE_53|5.2MB/s|B007-260618
   type: ss
   server: 47.91.74.232
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
-- name: 🇩🇪DE_59|573KB/s|M003-260806
+- name: 🇩🇪DE_51|9.9MB/s|B007-260618
   type: ss
-  server: 8.209.119.13
+  server: 8.211.38.49
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
-- name: 🇩🇪DE_60|1.2MB/s|B007-260618
+- name: 🇩🇪 Germany 02
+  type: ss
+  server: 8.220.81.25
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: 🇩🇪DE_107|6.1MB/s|M003-260806
+  type: ss
+  server: 8.220.83.202
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: تهیه تمام کانفینگ ها را، 𝑭𝒓𝒆𝒆𝒏𝒆𝒕𝒗𝒕👉 تلگرام | 🌐 | 94ms | SS (23
   type: ss
   server: 8.209.72.224
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
-- name: 🇩🇪 Германия | [KP]
+- name: تهیه تمام کانفینگ ها را، 𝑭𝒓𝒆𝒆𝒏𝒆𝒕𝒗𝒕👉 تلگرام | 🌐 | 100ms | SS (5
   type: ss
-  server: 8.209.80.17
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 🇩🇪DE_30|10.2MB/s|B007-260618
-  type: ss
-  server: 8.220.81.25
+  server: 8.211.57.86
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
@@ -91,18 +105,20 @@ proxy-groups:
 - name: AUTO
   type: url-test
   proxies:
-  - SG
-  - 🇭🇰HK_86|76KB/s|R002-260618
-  - 🇹🇷 Турция | [KP]
-  - 🇸🇬SG_36|753KB/s|B007-260618
-  - 🇩🇪DE_54|9.1MB/s|S004-260618
-  - 🇩🇪DE_52|7.0MB/s|M003-260806
-  - 🇩🇪DE_51|8.3MB/s|B007-260618
-  - 🇩🇪DE_47|3.8MB/s|B007-260618
-  - 🇩🇪DE_59|573KB/s|M003-260806
-  - 🇩🇪DE_60|1.2MB/s|B007-260618
+  - 🇭🇰HK_93|115KB/s|R002-260618
+  - 🇸🇬SG_34|1.0MB/s|B007-260618
+  - 🇩🇪DE_60|8.7MB/s|S004-260618
+  - 🇩🇪DE_59|4.5MB/s|M003-260806
   - 🇩🇪 Германия | [KP]
-  - 🇩🇪DE_30|10.2MB/s|B007-260618
+  - 🇩🇪 Германия | [KP] [2]
+  - ProxyRift 058
+  - 🇩🇪DE_57|9.5MB/s|B007-260618
+  - 🇩🇪DE_53|5.2MB/s|B007-260618
+  - 🇩🇪DE_51|9.9MB/s|B007-260618
+  - 🇩🇪 Germany 02
+  - 🇩🇪DE_107|6.1MB/s|M003-260806
+  - تهیه تمام کانفینگ ها را، 𝑭𝒓𝒆𝒆𝒏𝒆𝒕𝒗𝒕👉 تلگرام | 🌐 | 94ms | SS (23
+  - تهیه تمام کانفینگ ها را، 𝑭𝒓𝒆𝒆𝒏𝒆𝒕𝒗𝒕👉 تلگرام | 🌐 | 100ms | SS (5
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50

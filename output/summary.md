@@ -1,11 +1,11 @@
 # Auto VPNLink
 
-- **repositories:** 178
-- **candidate_urls:** 32769
-- **valid_sources:** 3
+- **repositories:** 170
+- **candidate_urls:** 40391
+- **valid_sources:** 0
 - **discovered_nodes:** 5000
-- **verified_endpoints:** 7
+- **verified_endpoints:** 18
 - **parsed_nodes:** 1
 - **clash_proxies:** 1
 - **singbox_outbounds:** 1
-- **Generated:** 2026-11-27 13:08:20 UTC
+- **Generated:** 2026-11-28 12:18:52 UTC
