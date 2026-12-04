@@ -1,5 +1,5 @@
 proxy-providers:
-  source_6:
+  source_1:
     type: http
     url: http://101.255.166.134:80
     interval: 86400
