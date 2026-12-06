@@ -3,50 +3,90 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇩🇪DE_3|253KB/s|M003-260806
+- name: '[OpenRay] 🇩🇪DE-168'
   type: ss
-  server: 8.209.73.203
+  server: 47.254.169.3
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
-- name: 🇩🇪 Германия | [KP]
+- name: DE - zhuhai.uk 02
   type: ss
-  server: 8.211.48.219
+  server: 47.254.183.65
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
-- name: تهیه تمام کانفینگ ها را، 𝑭𝒓𝒆𝒆𝒏𝒆𝒕𝒗𝒕👉 تلگرام | 🌐 | 94ms | SS (11
+- name: ProxyRift 366
   type: ss
-  server: 47.245.170.82
+  server: 8.211.14.247
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
-- name: '🇩🇪 Германия ⚡️ #4'
+- name: '🇩🇪 Германия ⚡️ #8'
   type: ss
   server: 8.220.81.25
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
-- name: 🇩🇪 Германия | [KP] [2]
+- name: 🇩🇪DE_17|72KB/s|M003-260806
   type: ss
   server: 107.151.141.5
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
   udp: true
+- name: '[OpenRay] 🇳🇱NL-236'
+  type: ss
+  server: 193.29.139.234
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: 4a2rfixophdjffa8KVA4Aa
+  udp: true
+- name: '[OpenRay] 🇺🇸US-11'
+  type: ss
+  server: 67.220.73.247
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: DGjtV63aPW3E
+  udp: true
+- name: '[OpenRay] 🇨🇦CA-69'
+  type: ss
+  server: 134.195.198.163
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: PmCqK98WqhSC
+  udp: true
+- name: '[OpenRay] 🇳🇱NL-237'
+  type: ss
+  server: 193.29.139.212
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: QCXDxuDlTTMD7jtgHUjIoj
+  udp: true
+- name: hamedp71::🇳🇱
+  type: ss
+  server: 216.172.144.199
+  port: 40643
+  cipher: chacha20-ietf-poly1305
+  password: Xd4G9xn7AgT88msCYC9MZfavMUqd3dWFNAvswi6KfaD9YcexptMbPn4cSECEMzDgvAMomAWJHyweqJer99ssMVYGH6TK8k4c
+  udp: true
 proxy-groups:
 - name: AUTO
   type: url-test
   proxies:
-  - 🇩🇪DE_3|253KB/s|M003-260806
-  - 🇩🇪 Германия | [KP]
-  - تهیه تمام کانفینگ ها را، 𝑭𝒓𝒆𝒆𝒏𝒆𝒕𝒗𝒕👉 تلگرام | 🌐 | 94ms | SS (11
-  - '🇩🇪 Германия ⚡️ #4'
-  - 🇩🇪 Германия | [KP] [2]
+  - '[OpenRay] 🇩🇪DE-168'
+  - DE - zhuhai.uk 02
+  - ProxyRift 366
+  - '🇩🇪 Германия ⚡️ #8'
+  - 🇩🇪DE_17|72KB/s|M003-260806
+  - '[OpenRay] 🇳🇱NL-236'
+  - '[OpenRay] 🇺🇸US-11'
+  - '[OpenRay] 🇨🇦CA-69'
+  - '[OpenRay] 🇳🇱NL-237'
+  - hamedp71::🇳🇱
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
