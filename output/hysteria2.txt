@@ -1,10 +1,2 @@
-hysteria2://0b396097d052915ef304b40d2bda6a2d@179.254.94.184:8443?insecure=1#%5BOpenRay%5D%20%F0%9F%87%A7%F0%9F%87%B7BR-3
-hysteria2://1beb216e3f60aea9555dae60d219a5ca@152.69.231.175:50160/?insecure=1&sni=152-69-231-175.liao.kdns.fr#%5BOpenRay%5D%20%F0%9F%87%B0%F0%9F%87%B7KR-46
-hysteria2://3d7634af8cb2c6cb4bac1c0efad8b43d@152.67.200.82:50160?insecure=1&sni=152-67-200-82.liao.kdns.fr#%5BOpenRay%5D%20%F0%9F%87%B0%F0%9F%87%B7KR-41
-hysteria2://7e68e32f-8015-4f37-9082-70e8b0b58043@13.229.225.124:443?sni=www.bing.com&insecure=1#ProxyRift%20940
-hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.163:13337?insecure=1#%F0%9F%87%A6%F0%9F%87%AA%20%40happ_tmn
-hysteria2://96c05d38-f509-4968-8970-4a11918983ec@48.102.142.245:443?insecure=1&sni=fi-reserv.alderfield.apruxdomain.xyz#ProxyRift%20960
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.174:443?insecure=1&sni=https%253a%252f%252ft.me%252fwangcai2%25f0%259f%2587%25a8%25f0%259f%2587%25b3#%5BOpenRay%5D%20%F0%9F%87%AD%F0%9F%87%B0HK-188
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.29:443?insecure=1&sni=https%253a%252f%252ft.me%252fwangcai2%25ef%25a3%25bf%25c3%25bc%25c3%25a1#%5BOpenRay%5D%20%F0%9F%87%AD%F0%9F%87%B0HK-58
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.29:443?insecure=1&sni=https%3A%2F%2Ft.me%2Fwangcai2%E2%89%A1%C6%92%C3%A7#%5BOpenRay%5D%20%F0%9F%87%AD%F0%9F%87%B0HK-164
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.29:443?sni=https%253A%252F%252Ft.me%252Fwangcai2%25E2%2581%25BF%25C3%259F&insecure=1#%5BOpenRay%5D%20%F0%9F%87%AD%F0%9F%87%B0HK-97
+hysteria2://1671a252e2a97dc2bda4e515475931da@132.226.226.189:50160?insecure=1&security=tls&sni=off#ProxyRift%201625
+hysteria2://1e2af256-7c5d-0001-8ebb-d00ea2925419@176.114.83.155:443?fp=firefox&sni=uzrwfepdkafipaehfh.fcloudservices.site#ProxyRift%201540

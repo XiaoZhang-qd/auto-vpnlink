@@ -3,42 +3,119 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: '[OpenRay] 🇩🇪DE-168'
+- name: ProxyRift 584
+  type: ss
+  server: 129.150.59.74
+  port: 14384
+  cipher: 2022-blake3-aes-256-gcm
+  password: sUR6Ny8Y6PSvHhl/DUxconwxg6VZyFdsdfaVCvEatJo=:7bTEhHgpErKiRjE1ega+H6pcpJsNLFB0CjQseujAHrA=
+  udp: true
+- name: 🇩🇪DE_35|90KB/s|M003-260806
+  type: ss
+  server: 3.77.202.230
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: 🇩🇪DE_13|268KB/s|M003-260806
+  type: ss
+  server: 47.245.174.67
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: '[OpenRay] 🇩🇪DE-172'
   type: ss
   server: 47.254.169.3
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
-- name: DE - zhuhai.uk 02
+- name: 🇩🇪 Germany 03
   type: ss
-  server: 47.254.183.65
+  server: 47.91.74.232
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
-- name: ProxyRift 366
+- name: 🇩🇪DE_25|73KB/s|M003-260806
+  type: ss
+  server: 47.91.91.123
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: ❓Other_17|490KB/s|B007-260618
+  type: ss
+  server: 8.209.119.127
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: 🇩🇪DE_14|312KB/s|B007-260618
+  type: ss
+  server: 8.209.72.224
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: DE
   type: ss
   server: 8.211.14.247
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
-- name: '🇩🇪 Германия ⚡️ #8'
+- name: 🇩🇪DE_30|244KB/s|B007-260618
+  type: ss
+  server: 8.211.31.20
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: 🌐 Freenetvt
+  type: ss
+  server: 8.211.53.194
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: '🇩🇪 Германия ⚡️ #167'
   type: ss
   server: 8.220.81.25
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
-- name: 🇩🇪DE_17|72KB/s|M003-260806
+- name: ProxyRift 676
   type: ss
-  server: 107.151.141.5
+  server: 18.132.194.203
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+  udp: true
+- name: 🇩🇪DE_26|78KB/s|M003-260806
+  type: ss
+  server: 3.8.154.124
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+  udp: true
+- name: 🇩🇪DE_29|572KB/s|A004-260618
+  type: ss
+  server: 3.8.215.242
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+  udp: true
+- name: 🇩🇪DE_27|132KB/s|M003-260806
+  type: ss
+  server: 107.151.141.157
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
   udp: true
-- name: '[OpenRay] 🇳🇱NL-236'
+- name: '[OpenRay] 🇳🇱NL-161'
   type: ss
   server: 193.29.139.234
   port: 8080
@@ -52,41 +129,28 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: DGjtV63aPW3E
   udp: true
-- name: '[OpenRay] 🇨🇦CA-69'
-  type: ss
-  server: 134.195.198.163
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: PmCqK98WqhSC
-  udp: true
-- name: '[OpenRay] 🇳🇱NL-237'
-  type: ss
-  server: 193.29.139.212
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: QCXDxuDlTTMD7jtgHUjIoj
-  udp: true
-- name: hamedp71::🇳🇱
-  type: ss
-  server: 216.172.144.199
-  port: 40643
-  cipher: chacha20-ietf-poly1305
-  password: Xd4G9xn7AgT88msCYC9MZfavMUqd3dWFNAvswi6KfaD9YcexptMbPn4cSECEMzDgvAMomAWJHyweqJer99ssMVYGH6TK8k4c
-  udp: true
 proxy-groups:
 - name: AUTO
   type: url-test
   proxies:
-  - '[OpenRay] 🇩🇪DE-168'
-  - DE - zhuhai.uk 02
-  - ProxyRift 366
-  - '🇩🇪 Германия ⚡️ #8'
-  - 🇩🇪DE_17|72KB/s|M003-260806
-  - '[OpenRay] 🇳🇱NL-236'
+  - ProxyRift 584
+  - 🇩🇪DE_35|90KB/s|M003-260806
+  - 🇩🇪DE_13|268KB/s|M003-260806
+  - '[OpenRay] 🇩🇪DE-172'
+  - 🇩🇪 Germany 03
+  - 🇩🇪DE_25|73KB/s|M003-260806
+  - ❓Other_17|490KB/s|B007-260618
+  - 🇩🇪DE_14|312KB/s|B007-260618
+  - DE
+  - 🇩🇪DE_30|244KB/s|B007-260618
+  - 🌐 Freenetvt
+  - '🇩🇪 Германия ⚡️ #167'
+  - ProxyRift 676
+  - 🇩🇪DE_26|78KB/s|M003-260806
+  - 🇩🇪DE_29|572KB/s|A004-260618
+  - 🇩🇪DE_27|132KB/s|M003-260806
+  - '[OpenRay] 🇳🇱NL-161'
   - '[OpenRay] 🇺🇸US-11'
-  - '[OpenRay] 🇨🇦CA-69'
-  - '[OpenRay] 🇳🇱NL-237'
-  - hamedp71::🇳🇱
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50

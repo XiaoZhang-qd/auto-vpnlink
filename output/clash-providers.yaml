@@ -1,95 +1,15 @@
 proxy-providers:
   source_1:
     type: http
-    url: http://101.132.249.207:3128
+    url: http://101.132.249.207:6588
     interval: 86400
     health-check:
       enable: true
       interval: 300
       url: https://www.gstatic.com/generate_204
-  source_2:
+  source_7:
     type: http
-    url: http://101.132.249.207:1337
-    interval: 86400
-    health-check:
-      enable: true
-      interval: 300
-      url: https://www.gstatic.com/generate_204
-  source_3:
-    type: http
-    url: http://101.132.249.207:9080
-    interval: 86400
-    health-check:
-      enable: true
-      interval: 300
-      url: https://www.gstatic.com/generate_204
-  source_9:
-    type: http
-    url: http://101.35.129.165:80
-    interval: 86400
-    health-check:
-      enable: true
-      interval: 300
-      url: https://www.gstatic.com/generate_204
-  source_10:
-    type: http
-    url: http://103.106.216.231:8097
-    interval: 86400
-    health-check:
-      enable: true
-      interval: 300
-      url: https://www.gstatic.com/generate_204
-  source_11:
-    type: http
-    url: http://103.111.122.2:80
-    interval: 86400
-    health-check:
-      enable: true
-      interval: 300
-      url: https://www.gstatic.com/generate_204
-  source_12:
-    type: http
-    url: http://103.111.225.106:8080
-    interval: 86400
-    health-check:
-      enable: true
-      interval: 300
-      url: https://www.gstatic.com/generate_204
-  source_13:
-    type: http
-    url: http://103.122.64.232:80
-    interval: 86400
-    health-check:
-      enable: true
-      interval: 300
-      url: https://www.gstatic.com/generate_204
-  source_14:
-    type: http
-    url: http://103.156.17.83:8080
-    interval: 86400
-    health-check:
-      enable: true
-      interval: 300
-      url: https://www.gstatic.com/generate_204
-  source_15:
-    type: http
-    url: http://103.157.117.238:8080
-    interval: 86400
-    health-check:
-      enable: true
-      interval: 300
-      url: https://www.gstatic.com/generate_204
-  source_16:
-    type: http
-    url: http://103.158.252.99:80
-    interval: 86400
-    health-check:
-      enable: true
-      interval: 300
-      url: https://www.gstatic.com/generate_204
-  source_17:
-    type: http
-    url: http://103.159.96.117:80
+    url: http://103.124.227.36:8090
     interval: 86400
     health-check:
       enable: true
