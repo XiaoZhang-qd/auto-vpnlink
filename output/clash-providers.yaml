@@ -1,5 +1,5 @@
 proxy-providers:
-  source_1:
+  source_5:
     type: http
     url: http://101.132.249.207:6588
     interval: 86400
@@ -7,9 +7,41 @@ proxy-providers:
       enable: true
       interval: 300
       url: https://www.gstatic.com/generate_204
-  source_7:
+  source_6:
     type: http
-    url: http://103.124.227.36:8090
+    url: http://101.132.249.207:8333
+    interval: 86400
+    health-check:
+      enable: true
+      interval: 300
+      url: https://www.gstatic.com/generate_204
+  source_8:
+    type: http
+    url: http://101.35.129.165:80
+    interval: 86400
+    health-check:
+      enable: true
+      interval: 300
+      url: https://www.gstatic.com/generate_204
+  source_9:
+    type: http
+    url: http://103.106.216.231:8097
+    interval: 86400
+    health-check:
+      enable: true
+      interval: 300
+      url: https://www.gstatic.com/generate_204
+  source_10:
+    type: http
+    url: http://103.111.122.2:80
+    interval: 86400
+    health-check:
+      enable: true
+      interval: 300
+      url: https://www.gstatic.com/generate_204
+  source_11:
+    type: http
+    url: http://103.122.64.232:80
     interval: 86400
     health-check:
       enable: true
