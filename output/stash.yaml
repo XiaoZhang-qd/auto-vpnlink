@@ -3,106 +3,66 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇩🇪 | @WhiteDNS | DE338|2.9MB/s|DNSOK|GPT⁺-DE
-  type: ss
-  server: 178.105.36.17
-  port: 4680
-  cipher: 2022-blake3-aes-128-gcm
-  password: 1JvlmtT4v8y1yGczDtT6Ww==:SMQE/Dhsx4w9ILIH7Z/OpQ==
-  udp: true
-- name: 🇫🇮 | @WhiteDNS | FI86|6.3MB/s|DNSOK|GPT⁺-FI
-  type: ss
-  server: 37.27.41.131
-  port: 4680
-  cipher: 2022-blake3-aes-128-gcm
-  password: 1JvlmtT4v8y1yGczDtT6Ww==:SMQE/Dhsx4w9ILIH7Z/OpQ==
-  udp: true
-- name: 🇸🇬 | @WhiteDNS | SG135|2.6MB/s|DNSOK|GPT⁺-SG
+- name: ProxyRift 1733
   type: ss
   server: 129.150.59.74
   port: 14384
   cipher: 2022-blake3-aes-256-gcm
   password: sUR6Ny8Y6PSvHhl/DUxconwxg6VZyFdsdfaVCvEatJo=:7bTEhHgpErKiRjE1ega+H6pcpJsNLFB0CjQseujAHrA=
   udp: true
-- name: 🇩🇪DE_10|514KB/s|M003-260806
+- name: 🇩🇪DE_3|149KB/s|A004-260618
   type: ss
-  server: 35.180.210.22
+  server: 54.194.72.172
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
   udp: true
-- name: ProxyRift 1291
+- name: ProxyRift 500
   type: ss
-  server: 47.254.171.1
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: ProxyRift 1798
-  type: ss
-  server: 47.91.78.232
+  server: 8.209.80.17
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
-- name: ProxyRift 1281
+- name: 🌐 Freenetvt
   type: ss
-  server: 8.209.117.187
+  server: 8.209.119.13
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
-- name: '🇩🇪 Германия ⚡️ #123'
+- name: '🇩🇪 Германия ⚡️ #198'
   type: ss
-  server: 8.211.14.247
+  server: 8.209.81.101
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
-- name: '@VPsave'
+- name: 🇩🇪DE_1|169KB/s|A004-260618
   type: ss
-  server: 47.254.169.3
+  server: 18.130.13.61
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
   udp: true
-- name: '🇩🇪 Германия ⚡️ #156'
+- name: hamedp71::🇺🇸
   type: ss
-  server: 8.220.81.25
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: ProxyRift 1905
-  type: ss
-  server: 129.146.63.107
-  port: 50356
-  cipher: 2022-blake3-chacha20-poly1305
-  password: O65gnZClbLsfyzJa8g0Mlxy7QYzxWpo+I07TwHY7Wx0=
-  udp: true
-- name: 🇳🇱 Netherlands 03
-  type: ss
-  server: 108.181.122.170
+  server: 108.181.88.2
   port: 443
   cipher: chacha20-ietf-poly1305
-  password: CJmTCCx7Ltud
+  password: 6yzcGxLalx0T
   udp: true
 proxy-groups:
 - name: AUTO
   type: url-test
   proxies:
-  - 🇩🇪 | @WhiteDNS | DE338|2.9MB/s|DNSOK|GPT⁺-DE
-  - 🇫🇮 | @WhiteDNS | FI86|6.3MB/s|DNSOK|GPT⁺-FI
-  - 🇸🇬 | @WhiteDNS | SG135|2.6MB/s|DNSOK|GPT⁺-SG
-  - 🇩🇪DE_10|514KB/s|M003-260806
-  - ProxyRift 1291
-  - ProxyRift 1798
-  - ProxyRift 1281
-  - '🇩🇪 Германия ⚡️ #123'
-  - '@VPsave'
-  - '🇩🇪 Германия ⚡️ #156'
-  - ProxyRift 1905
-  - 🇳🇱 Netherlands 03
+  - ProxyRift 1733
+  - 🇩🇪DE_3|149KB/s|A004-260618
+  - ProxyRift 500
+  - 🌐 Freenetvt
+  - '🇩🇪 Германия ⚡️ #198'
+  - 🇩🇪DE_1|169KB/s|A004-260618
+  - hamedp71::🇺🇸
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
