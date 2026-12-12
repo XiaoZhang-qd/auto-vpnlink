@@ -3,58 +3,44 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 США | [KP]
-  type: ss
-  server: 68.164.50.198
-  port: 44326
-  cipher: 2022-blake3-aes-128-gcm
-  password: 1/XJ4FuKp5cmPrP+LDvGUQ==:eTX0Gm4urgfkyrATLduUHg==
-  udp: true
-- name: ProxyRift 1553
+- name: 🌐 Freenetvt
   type: ss
   server: 129.150.59.74
   port: 14384
   cipher: 2022-blake3-aes-256-gcm
   password: sUR6Ny8Y6PSvHhl/DUxconwxg6VZyFdsdfaVCvEatJo=:7bTEhHgpErKiRjE1ega+H6pcpJsNLFB0CjQseujAHrA=
   udp: true
-- name: 🇩🇪DE_15|175KB/s|M003-260806
+- name: 🇩🇪DE_9|74KB/s|A004-260618
   type: ss
-  server: 34.244.172.79
+  server: 13.37.225.213
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  udp: true
+- name: ❓Other_19|69KB/s|A004-260618
+  type: ss
+  server: 34.240.190.51
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
   udp: true
-- name: ❓Other_30|64KB/s|B007-260618
+- name: 🇩🇪DE_13|146KB/s|M003-260806
   type: ss
-  server: 34.253.222.125
+  server: 34.244.187.159
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
   udp: true
-- name: 🇩🇪DE_9|205KB/s|F003-260618
+- name: ❓Other_14|95KB/s|F003-260618
   type: ss
   server: 18.133.222.237
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
   udp: true
-- name: 🇩🇪DE_8|228KB/s|F003-260618
+- name: 🇩🇪DE_8|138KB/s|A004-260618
   type: ss
-  server: 3.8.116.72
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-  udp: true
-- name: ProxyRift 1276
-  type: ss
-  server: 18.171.190.71
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-  udp: true
-- name: filembad-1
-  type: ss
-  server: 18.130.74.52
+  server: 35.177.221.187
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
@@ -63,14 +49,12 @@ proxy-groups:
 - name: AUTO
   type: url-test
   proxies:
-  - 🇺🇸 США | [KP]
-  - ProxyRift 1553
-  - 🇩🇪DE_15|175KB/s|M003-260806
-  - ❓Other_30|64KB/s|B007-260618
-  - 🇩🇪DE_9|205KB/s|F003-260618
-  - 🇩🇪DE_8|228KB/s|F003-260618
-  - ProxyRift 1276
-  - filembad-1
+  - 🌐 Freenetvt
+  - 🇩🇪DE_9|74KB/s|A004-260618
+  - ❓Other_19|69KB/s|A004-260618
+  - 🇩🇪DE_13|146KB/s|M003-260806
+  - ❓Other_14|95KB/s|F003-260618
+  - 🇩🇪DE_8|138KB/s|A004-260618
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
