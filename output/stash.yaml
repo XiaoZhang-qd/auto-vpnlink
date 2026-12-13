@@ -3,44 +3,142 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🌐 Freenetvt
+- name: 🇺🇸US_255|568KB/s|A004-260618
+  type: ss
+  server: 16.216.65.71
+  port: 2096
+  cipher: 2022-blake3-aes-256-gcm
+  password: AOi5jxhye6vphDseK5nDKS5yw1DBwnFyMTAoXEeXn/0=
+  udp: true
+- name: '@SylphNet | 1405-09-22 #137'
   type: ss
   server: 129.150.59.74
   port: 14384
   cipher: 2022-blake3-aes-256-gcm
   password: sUR6Ny8Y6PSvHhl/DUxconwxg6VZyFdsdfaVCvEatJo=:7bTEhHgpErKiRjE1ega+H6pcpJsNLFB0CjQseujAHrA=
   udp: true
-- name: 🇩🇪DE_9|74KB/s|A004-260618
+- name: 🇩🇪DE_43|1.7MB/s|A004-260618
   type: ss
   server: 13.37.225.213
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
   udp: true
-- name: ❓Other_19|69KB/s|A004-260618
+- name: 🇩🇪DE_66|2.4MB/s|A004-260618
+  type: ss
+  server: 13.38.75.169
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  udp: true
+- name: 🇩🇪DE_93|2.9MB/s|B007-260618
+  type: ss
+  server: 13.39.242.163
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  udp: true
+- name: 🇩🇪DE_110|894KB/s|M003-260806
+  type: ss
+  server: 15.188.127.5
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  udp: true
+- name: 🇩🇪DE_64|805KB/s|A004-260618
+  type: ss
+  server: 15.237.126.35
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  udp: true
+- name: 🇩🇪DE_52|1.0MB/s|M003-260806
+  type: ss
+  server: 15.237.142.154
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  udp: true
+- name: 🇩🇪DE_71|258KB/s|A004-260618
+  type: ss
+  server: 35.180.44.17
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  udp: true
+- name: 🇩🇪DE_76|1.3MB/s|A004-260618
+  type: ss
+  server: 51.44.168.156
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  udp: true
+- name: ❓Other_32|363KB/s|B007-260618
+  type: ss
+  server: 108.131.68.131
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  udp: true
+- name: 🇩🇪DE_38|1.8MB/s|A004-260618
   type: ss
   server: 34.240.190.51
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
   udp: true
-- name: 🇩🇪DE_13|146KB/s|M003-260806
+- name: 🇩🇪DE_91|518KB/s|B007-260618
   type: ss
-  server: 34.244.187.159
+  server: 34.245.179.150
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
   udp: true
-- name: ❓Other_14|95KB/s|F003-260618
+- name: 🇩🇪DE_111|1.3MB/s|M003-260806
   type: ss
-  server: 18.133.222.237
+  server: 54.154.184.35
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
   udp: true
-- name: 🇩🇪DE_8|138KB/s|A004-260618
+- name: 🇩🇪DE_112|2.3MB/s|M003-260806
   type: ss
-  server: 35.177.221.187
+  server: 54.194.198.81
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  udp: true
+- name: 🇩🇪DE_53|157KB/s|A004-260618
+  type: ss
+  server: 54.194.37.36
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  udp: true
+- name: 🇩🇪DE_113|1.0MB/s|M003-260806
+  type: ss
+  server: 54.217.5.171
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  udp: true
+- name: 🇩🇪DE_114|1.5MB/s|M003-260806
+  type: ss
+  server: 54.247.223.133
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  udp: true
+- name: 🇩🇪DE_55|840KB/s|A004-260618
+  type: ss
+  server: 63.35.163.200
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  udp: true
+- name: 🇩🇪DE_84|2.7MB/s|A004-260618
+  type: ss
+  server: 18.170.74.192
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
@@ -49,12 +147,26 @@ proxy-groups:
 - name: AUTO
   type: url-test
   proxies:
-  - 🌐 Freenetvt
-  - 🇩🇪DE_9|74KB/s|A004-260618
-  - ❓Other_19|69KB/s|A004-260618
-  - 🇩🇪DE_13|146KB/s|M003-260806
-  - ❓Other_14|95KB/s|F003-260618
-  - 🇩🇪DE_8|138KB/s|A004-260618
+  - 🇺🇸US_255|568KB/s|A004-260618
+  - '@SylphNet | 1405-09-22 #137'
+  - 🇩🇪DE_43|1.7MB/s|A004-260618
+  - 🇩🇪DE_66|2.4MB/s|A004-260618
+  - 🇩🇪DE_93|2.9MB/s|B007-260618
+  - 🇩🇪DE_110|894KB/s|M003-260806
+  - 🇩🇪DE_64|805KB/s|A004-260618
+  - 🇩🇪DE_52|1.0MB/s|M003-260806
+  - 🇩🇪DE_71|258KB/s|A004-260618
+  - 🇩🇪DE_76|1.3MB/s|A004-260618
+  - ❓Other_32|363KB/s|B007-260618
+  - 🇩🇪DE_38|1.8MB/s|A004-260618
+  - 🇩🇪DE_91|518KB/s|B007-260618
+  - 🇩🇪DE_111|1.3MB/s|M003-260806
+  - 🇩🇪DE_112|2.3MB/s|M003-260806
+  - 🇩🇪DE_53|157KB/s|A004-260618
+  - 🇩🇪DE_113|1.0MB/s|M003-260806
+  - 🇩🇪DE_114|1.5MB/s|M003-260806
+  - 🇩🇪DE_55|840KB/s|A004-260618
+  - 🇩🇪DE_84|2.7MB/s|A004-260618
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
