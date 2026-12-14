@@ -1,12 +1,12 @@
 {
-  "candidate_limit": 42,
-  "tested": 15,
+  "candidate_limit": 39,
+  "tested": 18,
   "skipped": 0,
   "healthy": 10,
-  "failed": 5,
+  "failed": 8,
   "success_target": 10,
   "target_reached": true,
-  "runner_public_ip": "20.51.118.233",
+  "runner_public_ip": "4.155.111.11",
   "allowed_types": [
     "hysteria",
     "hysteria2",
@@ -19,37 +19,28 @@
   "rounds": 3,
   "results": [
     {
-      "uri": "ss://2022-blake3-aes-128-gcm:1JvlmtT4v8y1yGczDtT6Ww==:SMQE/Dhsx4w9ILIH7Z/OpQ==@de-smart.rehan-iogsar.ir:4680#%F0%9F%87%A9%F0%9F%87%AA%20%7C%20@WhiteDNS%20%7C%20DE267%7C26.7MB/s%7CDNSOK%7CGPT%E2%81%BA-DE",
-      "name": "🇩🇪 | @WhiteDNS | DE267|26.7MB/s|DNSOK|GPT⁺-DE",
+      "uri": "ss://2022-blake3-aes-128-gcm:NzJlOTQ5NWYtM2ZkYi00Cg==@103.11.76.248:28679#",
+      "name": "ss-1",
       "type": "ss",
-      "server": "de-smart.rehan-iogsar.ir",
-      "port": 4680,
+      "server": "103.11.76.248",
+      "port": 28679,
       "ok": false,
       "reason": "no_proxied_public_ip"
     },
     {
-      "uri": "ss://2022-blake3-aes-256-gcm:AOi5jxhye6vphDseK5nDKS5yw1DBwnFyMTAoXEeXn%2F0%3D@16.216.65.71:2096#%F0%9F%87%BA%F0%9F%87%B8US_255%7C568KB%2Fs%7CA004-260618",
-      "name": "🇺🇸US_255|568KB/s|A004-260618",
+      "uri": "ss://2022-blake3-aes-256-gcm:AOi5jxhye6vphDseK5nDKS5yw1DBwnFyMTAoXEeXn%2F0%3D@16.216.65.71:2096#%E2%9D%93Other_40%7C293KB%2Fs%7CA004-260618",
+      "name": "❓Other_40|293KB/s|A004-260618",
       "type": "ss",
       "server": "16.216.65.71",
       "port": 2096,
-      "ok": true,
-      "reason": "internet_stable_real_egress"
-    },
-    {
-      "uri": "ss://2022-blake3-aes-256-gcm:YoO9WHQgblEYq9YHR2AFambKt8ADad0PI5LcUR7Jnj8%3D%3AZvE6yOKUS%2BF%2BzMe5989Mnx84et61Y37233tXqMqtSmc%3D@5.8.34.93:8444#%F0%9F%87%B3%F0%9F%87%B1NL_85%7C69KB%2Fs%7CM003-260806",
-      "name": "🇳🇱NL_85|69KB/s|M003-260806",
-      "type": "ss",
-      "server": "5.8.34.93",
-      "port": 8444,
       "ok": false,
       "reason": "no_proxied_public_ip"
     },
     {
-      "uri": "ss://2022-blake3-aes-256-gcm:YoO9WHQgblEYq9YHR2AFambKt8ADad0PI5LcUR7Jnj8%3D%3AzkJ4MetGKP2DFtb3JQwnP3%2BOukp%2Bqbba2asY98I%2BXRk%3D@5.8.34.93:8444#%F0%9F%87%B3%F0%9F%87%B1NL_128%7C709KB%2Fs%7CM003-260806",
-      "name": "🇳🇱NL_128|709KB/s|M003-260806",
+      "uri": "ss://2022-blake3-aes-256-gcm:YoO9WHQgblEYq9YHR2AFambKt8ADad0PI5LcUR7Jnj8%3D%3AZvE6yOKUS%2BF%2BzMe5989Mnx84et61Y37233tXqMqtSmc%3D@64.188.98.2:8444#%F0%9F%87%A9%F0%9F%87%AADE_86%7C602KB%2Fs%7CA004-260618",
+      "name": "🇩🇪DE_86|602KB/s|A004-260618",
       "type": "ss",
-      "server": "5.8.34.93",
+      "server": "64.188.98.2",
       "port": 8444,
       "ok": false,
       "reason": "no_proxied_public_ip"
@@ -73,8 +64,8 @@
       "reason": "no_proxied_public_ip"
     },
     {
-      "uri": "ss://2022-blake3-aes-256-gcm:sUR6Ny8Y6PSvHhl%2FDUxconwxg6VZyFdsdfaVCvEatJo%3D%3A7bTEhHgpErKiRjE1ega%2BH6pcpJsNLFB0CjQseujAHrA%3D@129.150.59.74:14384#%40SylphNet%20%7C%201405-09-22%20%23137",
-      "name": "@SylphNet | 1405-09-22 #137",
+      "uri": "ss://2022-blake3-aes-256-gcm:sUR6Ny8Y6PSvHhl%2FDUxconwxg6VZyFdsdfaVCvEatJo%3D%3A7bTEhHgpErKiRjE1ega%2BH6pcpJsNLFB0CjQseujAHrA%3D@129.150.59.74:14384#%F0%9F%87%B8%F0%9F%87%ACSG_33%7C530KB%2Fs%7CA004-260618",
+      "name": "🇸🇬SG_33|530KB/s|A004-260618",
       "type": "ss",
       "server": "129.150.59.74",
       "port": 14384,
@@ -82,26 +73,17 @@
       "reason": "internet_stable_real_egress"
     },
     {
-      "uri": "ss://2022-blake3-chacha20-poly1305:%2BSwuws7mvR4pbA6jXQMD2jNPg0A9xX%2FOzu%2BaHYTMdvg%3D@13.37.225.213:443#%F0%9F%87%A9%F0%9F%87%AADE_43%7C1.7MB%2Fs%7CA004-260618",
-      "name": "🇩🇪DE_43|1.7MB/s|A004-260618",
+      "uri": "ss://2022-blake3-chacha20-poly1305:%2BSwuws7mvR4pbA6jXQMD2jNPg0A9xX%2FOzu%2BaHYTMdvg%3D@13.38.46.30:443#%F0%9F%87%A9%F0%9F%87%AADE_94%7C248KB%2Fs%7CA004-260618",
+      "name": "🇩🇪DE_94|248KB/s|A004-260618",
       "type": "ss",
-      "server": "13.37.225.213",
+      "server": "13.38.46.30",
       "port": 443,
       "ok": true,
       "reason": "internet_stable_real_egress"
     },
     {
-      "uri": "ss://2022-blake3-chacha20-poly1305:%2BSwuws7mvR4pbA6jXQMD2jNPg0A9xX%2FOzu%2BaHYTMdvg%3D@13.38.75.169:443#%F0%9F%87%A9%F0%9F%87%AADE_66%7C2.4MB%2Fs%7CA004-260618",
-      "name": "🇩🇪DE_66|2.4MB/s|A004-260618",
-      "type": "ss",
-      "server": "13.38.75.169",
-      "port": 443,
-      "ok": true,
-      "reason": "internet_stable_real_egress"
-    },
-    {
-      "uri": "ss://2022-blake3-chacha20-poly1305:%2BSwuws7mvR4pbA6jXQMD2jNPg0A9xX%2FOzu%2BaHYTMdvg%3D@13.39.242.163:443#%F0%9F%87%A9%F0%9F%87%AADE_93%7C2.9MB%2Fs%7CB007-260618",
-      "name": "🇩🇪DE_93|2.9MB/s|B007-260618",
+      "uri": "ss://2022-blake3-chacha20-poly1305:%2BSwuws7mvR4pbA6jXQMD2jNPg0A9xX%2FOzu%2BaHYTMdvg%3D@13.39.242.163:443#%F0%9F%87%A9%F0%9F%87%AADE_47%7C951KB%2Fs%7CB007-260618",
+      "name": "🇩🇪DE_47|951KB/s|B007-260618",
       "type": "ss",
       "server": "13.39.242.163",
       "port": 443,
@@ -109,17 +91,8 @@
       "reason": "internet_stable_real_egress"
     },
     {
-      "uri": "ss://2022-blake3-chacha20-poly1305:%2BSwuws7mvR4pbA6jXQMD2jNPg0A9xX%2FOzu%2BaHYTMdvg%3D@15.188.127.5:443#%F0%9F%87%A9%F0%9F%87%AADE_110%7C894KB%2Fs%7CM003-260806",
-      "name": "🇩🇪DE_110|894KB/s|M003-260806",
-      "type": "ss",
-      "server": "15.188.127.5",
-      "port": 443,
-      "ok": true,
-      "reason": "internet_stable_real_egress"
-    },
-    {
-      "uri": "ss://2022-blake3-chacha20-poly1305:%2BSwuws7mvR4pbA6jXQMD2jNPg0A9xX%2FOzu%2BaHYTMdvg%3D@15.237.126.35:443#%F0%9F%87%A9%F0%9F%87%AADE_64%7C805KB%2Fs%7CA004-260618",
-      "name": "🇩🇪DE_64|805KB/s|A004-260618",
+      "uri": "ss://2022-blake3-chacha20-poly1305:%2BSwuws7mvR4pbA6jXQMD2jNPg0A9xX%2FOzu%2BaHYTMdvg%3D@15.237.126.35:443#%F0%9F%87%A9%F0%9F%87%AADE_35%7C87KB%2Fs%7CA004-260618",
+      "name": "🇩🇪DE_35|87KB/s|A004-260618",
       "type": "ss",
       "server": "15.237.126.35",
       "port": 443,
@@ -127,28 +100,82 @@
       "reason": "internet_stable_real_egress"
     },
     {
-      "uri": "ss://2022-blake3-chacha20-poly1305:%2BSwuws7mvR4pbA6jXQMD2jNPg0A9xX%2FOzu%2BaHYTMdvg%3D@15.237.142.154:443#%F0%9F%87%A9%F0%9F%87%AADE_52%7C1.0MB%2Fs%7CM003-260806",
-      "name": "🇩🇪DE_52|1.0MB/s|M003-260806",
+      "uri": "ss://2022-blake3-chacha20-poly1305:%2BSwuws7mvR4pbA6jXQMD2jNPg0A9xX%2FOzu%2BaHYTMdvg%3D@35.180.110.148:443#%F0%9F%87%A9%F0%9F%87%AADE_98%7C1.6MB%2Fs%7CA004-260618",
+      "name": "🇩🇪DE_98|1.6MB/s|A004-260618",
       "type": "ss",
-      "server": "15.237.142.154",
+      "server": "35.180.110.148",
       "port": 443,
       "ok": true,
       "reason": "internet_stable_real_egress"
     },
     {
-      "uri": "ss://2022-blake3-chacha20-poly1305:%2BSwuws7mvR4pbA6jXQMD2jNPg0A9xX%2FOzu%2BaHYTMdvg%3D@35.180.44.17:443#%F0%9F%87%A9%F0%9F%87%AADE_71%7C258KB%2Fs%7CA004-260618",
-      "name": "🇩🇪DE_71|258KB/s|A004-260618",
+      "uri": "ss://2022-blake3-chacha20-poly1305:%2BSwuws7mvR4pbA6jXQMD2jNPg0A9xX%2FOzu%2BaHYTMdvg%3D@51.44.164.78:443#%E2%9D%93Other_71%7C161KB%2Fs%7CA004-260618",
+      "name": "❓Other_71|161KB/s|A004-260618",
       "type": "ss",
-      "server": "35.180.44.17",
+      "server": "51.44.164.78",
       "port": 443,
       "ok": true,
       "reason": "internet_stable_real_egress"
     },
     {
-      "uri": "ss://2022-blake3-chacha20-poly1305:%2BSwuws7mvR4pbA6jXQMD2jNPg0A9xX%2FOzu%2BaHYTMdvg%3D@51.44.168.156:443#%F0%9F%87%A9%F0%9F%87%AADE_76%7C1.3MB%2Fs%7CA004-260618",
-      "name": "🇩🇪DE_76|1.3MB/s|A004-260618",
+      "uri": "ss://2022-blake3-chacha20-poly1305:0F8GhH%2FjD27Oi%2BfaV0xw4cNcv7VVSaXr5ZWdUxEePhE%3D@18.203.233.20:443#%F0%9F%87%A9%F0%9F%87%AADE_89%7C223KB%2Fs%7CA004-260618",
+      "name": "🇩🇪DE_89|223KB/s|A004-260618",
       "type": "ss",
-      "server": "51.44.168.156",
+      "server": "18.203.233.20",
+      "port": 443,
+      "ok": true,
+      "reason": "internet_stable_real_egress"
+    },
+    {
+      "uri": "ss://2022-blake3-chacha20-poly1305:0F8GhH%2FjD27Oi%2BfaV0xw4cNcv7VVSaXr5ZWdUxEePhE%3D@3.252.189.28:443#%F0%9F%87%A9%F0%9F%87%AADE_82%7C1.9MB%2Fs%7CM003-260806",
+      "name": "🇩🇪DE_82|1.9MB/s|M003-260806",
+      "type": "ss",
+      "server": "3.252.189.28",
+      "port": 443,
+      "ok": true,
+      "reason": "internet_stable_real_egress"
+    },
+    {
+      "uri": "ss://2022-blake3-chacha20-poly1305:0F8GhH%2FjD27Oi%2BfaV0xw4cNcv7VVSaXr5ZWdUxEePhE%3D@34.240.190.51:443#%F0%9F%87%A9%F0%9F%87%AADE_6%7C2.5MB%2Fs%7CA004-260618",
+      "name": "🇩🇪DE_6|2.5MB/s|A004-260618",
+      "type": "ss",
+      "server": "34.240.190.51",
+      "port": 443,
+      "ok": false,
+      "reason": "no_proxied_public_ip"
+    },
+    {
+      "uri": "ss://2022-blake3-chacha20-poly1305:0F8GhH%2FjD27Oi%2BfaV0xw4cNcv7VVSaXr5ZWdUxEePhE%3D@34.245.179.150:443#%F0%9F%87%A9%F0%9F%87%AADE_46%7C1.7MB%2Fs%7CB007-260618",
+      "name": "🇩🇪DE_46|1.7MB/s|B007-260618",
+      "type": "ss",
+      "server": "34.245.179.150",
+      "port": 443,
+      "ok": false,
+      "reason": "no_proxied_public_ip"
+    },
+    {
+      "uri": "ss://2022-blake3-chacha20-poly1305:0F8GhH%2FjD27Oi%2BfaV0xw4cNcv7VVSaXr5ZWdUxEePhE%3D@52.17.41.3:443#%F0%9F%87%A9%F0%9F%87%AADE_83%7C1.6MB%2Fs%7CM003-260806",
+      "name": "🇩🇪DE_83|1.6MB/s|M003-260806",
+      "type": "ss",
+      "server": "52.17.41.3",
+      "port": 443,
+      "ok": true,
+      "reason": "internet_stable_real_egress"
+    },
+    {
+      "uri": "ss://2022-blake3-chacha20-poly1305:0F8GhH%2FjD27Oi%2BfaV0xw4cNcv7VVSaXr5ZWdUxEePhE%3D@54.154.184.35:443#%F0%9F%87%A9%F0%9F%87%AADE_57%7C593KB%2Fs%7CM003-260806",
+      "name": "🇩🇪DE_57|593KB/s|M003-260806",
+      "type": "ss",
+      "server": "54.154.184.35",
+      "port": 443,
+      "ok": false,
+      "reason": "no_proxied_public_ip"
+    },
+    {
+      "uri": "ss://2022-blake3-chacha20-poly1305:0F8GhH%2FjD27Oi%2BfaV0xw4cNcv7VVSaXr5ZWdUxEePhE%3D@54.217.18.186:443#%F0%9F%87%A9%F0%9F%87%AADE_66%7C2.0MB%2Fs%7CA004-260618",
+      "name": "🇩🇪DE_66|2.0MB/s|A004-260618",
+      "type": "ss",
+      "server": "54.217.18.186",
       "port": 443,
       "ok": true,
       "reason": "internet_stable_real_egress"
