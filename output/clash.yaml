@@ -3,170 +3,50 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇭🇰HK_11|82KB/s|M003-260806
-  type: ss
-  server: 187.54.52.254
-  port: 30115
-  cipher: 2022-blake3-aes-256-gcm
-  password: bm0OMtdY8v/SOYzAqxukrpdVELY5HyuGwyw5kc4MsDI=
-  udp: true
-- name: 🇸🇬SG_5|97KB/s|A004-260618
+- name: SG
   type: ss
   server: 129.150.59.74
   port: 14384
   cipher: 2022-blake3-aes-256-gcm
   password: sUR6Ny8Y6PSvHhl/DUxconwxg6VZyFdsdfaVCvEatJo=:7bTEhHgpErKiRjE1ega+H6pcpJsNLFB0CjQseujAHrA=
   udp: true
-- name: 🇩🇪DE_27|114KB/s|A004-260618
-  type: ss
-  server: 15.188.147.219
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
-  udp: true
-- name: 🇩🇪DE_30|176KB/s|B007-260618
-  type: ss
-  server: 15.224.211.68
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
-  udp: true
-- name: 🇩🇪DE_22|264KB/s|A004-260618
-  type: ss
-  server: 15.237.187.247
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
-  udp: true
-- name: ❓Other_65|114KB/s|B007-260618
-  type: ss
-  server: 15.237.247.48
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
-  udp: true
-- name: 🇩🇪DE_13|207KB/s|M003-260806
-  type: ss
-  server: 51.44.165.46
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
-  udp: true
-- name: 🇩🇪DE_25|164KB/s|A004-260618
-  type: ss
-  server: 176.34.148.10
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
-  udp: true
-- name: 🇩🇪DE_34|1.8MB/s|A004-260618
-  type: ss
-  server: 176.34.155.68
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
-  udp: true
-- name: ❓Other_121|131KB/s|R002-260618
-  type: ss
-  server: 3.251.64.206
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
-  udp: true
-- name: ❓Other_81|94KB/s|A004-260618
-  type: ss
-  server: 3.254.102.136
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
-  udp: true
-- name: 🇩🇪DE_26|92KB/s|A004-260618
-  type: ss
-  server: 34.249.141.121
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
-  udp: true
-- name: 🇩🇪DE_41|93KB/s|A004-260618
-  type: ss
-  server: 34.250.250.116
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
-  udp: true
-- name: 🇩🇪DE_44|302KB/s|A004-260618
-  type: ss
-  server: 63.189.192.42
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 🇩🇪DE_51|193KB/s|M003-260806
-  type: ss
-  server: 18.171.166.6
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-  udp: true
-- name: 🇺🇸 | @WhiteDNS | US902|2.9MB/s|DNSOK|GPT⁺-US
+- name: '0711'
   type: ss
   server: 129.146.73.150
   port: 50356
   cipher: 2022-blake3-chacha20-poly1305
   password: d5GvsVFuKl5uxVOEvXxgerOWX5onj0IZM3RI2i4l/hc=
   udp: true
-- name: '[OpenRay] 🇳🇱NL-158'
+- name: '0030'
   type: ss
-  server: 193.29.139.234
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: 4a2rfixophdjffa8KVA4Aa
-  udp: true
-- name: '[OpenRay] 🇺🇸US-14'
-  type: ss
-  server: 67.220.73.247
+  server: 108.181.122.170
   port: 443
   cipher: chacha20-ietf-poly1305
-  password: DGjtV63aPW3E
+  password: CJmTCCx7Ltud
   udp: true
-- name: '[OpenRay] 🇨🇦CA-66'
+- name: '0701'
   type: ss
-  server: 134.195.198.163
+  server: 108.181.133.138
   port: 443
   cipher: chacha20-ietf-poly1305
-  password: PmCqK98WqhSC
+  password: H12pAAJYL
   udp: true
-- name: 🇺🇸
+- name: '0254'
   type: ss
-  server: 38.99.82.34
-  port: 443
+  server: 216.172.144.199
+  port: 40643
   cipher: chacha20-ietf-poly1305
-  password: TyWIy6paiFUX
+  password: Xd4G9xn7AgT88msCYC9MZfavMUqd3dWFNAvswi6KfaD9YcexptMbPn4cSECEMzDgvAMomAWJHyweqJer99ssMVYGH6TK8k4c
   udp: true
 proxy-groups:
 - name: AUTO
   type: url-test
   proxies:
-  - 🇭🇰HK_11|82KB/s|M003-260806
-  - 🇸🇬SG_5|97KB/s|A004-260618
-  - 🇩🇪DE_27|114KB/s|A004-260618
-  - 🇩🇪DE_30|176KB/s|B007-260618
-  - 🇩🇪DE_22|264KB/s|A004-260618
-  - ❓Other_65|114KB/s|B007-260618
-  - 🇩🇪DE_13|207KB/s|M003-260806
-  - 🇩🇪DE_25|164KB/s|A004-260618
-  - 🇩🇪DE_34|1.8MB/s|A004-260618
-  - ❓Other_121|131KB/s|R002-260618
-  - ❓Other_81|94KB/s|A004-260618
-  - 🇩🇪DE_26|92KB/s|A004-260618
-  - 🇩🇪DE_41|93KB/s|A004-260618
-  - 🇩🇪DE_44|302KB/s|A004-260618
-  - 🇩🇪DE_51|193KB/s|M003-260806
-  - 🇺🇸 | @WhiteDNS | US902|2.9MB/s|DNSOK|GPT⁺-US
-  - '[OpenRay] 🇳🇱NL-158'
-  - '[OpenRay] 🇺🇸US-14'
-  - '[OpenRay] 🇨🇦CA-66'
-  - 🇺🇸
+  - SG
+  - '0711'
+  - '0030'
+  - '0701'
+  - '0254'
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
