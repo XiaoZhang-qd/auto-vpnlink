@@ -3,50 +3,34 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: SG
+- name: 🌐 Freenetvt
   type: ss
   server: 129.150.59.74
   port: 14384
   cipher: 2022-blake3-aes-256-gcm
   password: sUR6Ny8Y6PSvHhl/DUxconwxg6VZyFdsdfaVCvEatJo=:7bTEhHgpErKiRjE1ega+H6pcpJsNLFB0CjQseujAHrA=
   udp: true
-- name: '0711'
+- name: ProxyRift 115
   type: ss
   server: 129.146.73.150
   port: 50356
   cipher: 2022-blake3-chacha20-poly1305
   password: d5GvsVFuKl5uxVOEvXxgerOWX5onj0IZM3RI2i4l/hc=
   udp: true
-- name: '0030'
+- name: '🇨🇦 Канада ⚡️ #3'
   type: ss
-  server: 108.181.122.170
+  server: 134.195.198.163
   port: 443
   cipher: chacha20-ietf-poly1305
-  password: CJmTCCx7Ltud
-  udp: true
-- name: '0701'
-  type: ss
-  server: 108.181.133.138
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: H12pAAJYL
-  udp: true
-- name: '0254'
-  type: ss
-  server: 216.172.144.199
-  port: 40643
-  cipher: chacha20-ietf-poly1305
-  password: Xd4G9xn7AgT88msCYC9MZfavMUqd3dWFNAvswi6KfaD9YcexptMbPn4cSECEMzDgvAMomAWJHyweqJer99ssMVYGH6TK8k4c
+  password: PmCqK98WqhSC
   udp: true
 proxy-groups:
 - name: AUTO
   type: url-test
   proxies:
-  - SG
-  - '0711'
-  - '0030'
-  - '0701'
-  - '0254'
+  - 🌐 Freenetvt
+  - ProxyRift 115
+  - '🇨🇦 Канада ⚡️ #3'
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
