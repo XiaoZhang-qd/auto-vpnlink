@@ -3,34 +3,42 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🌐 Freenetvt
+- name: 🇺🇸 | @WhiteDNS | US1587|7.0MB/s|DNSOK|GPT⁺-NL
+  type: ss
+  server: vip12.farvyboy.ir
+  port: 39182
+  cipher: 2022-blake3-aes-256-gcm
+  password: TUBNn9B/0qyKsCHPhcDXQxk3MCEXT4P9ZfcSAKRB6ug=:hN9B4wetULypvH2TNTscpTnUiYQHRviEsv+w8P56TX8=
+  udp: true
+- name: ProxyRift 073
   type: ss
   server: 129.150.59.74
   port: 14384
   cipher: 2022-blake3-aes-256-gcm
   password: sUR6Ny8Y6PSvHhl/DUxconwxg6VZyFdsdfaVCvEatJo=:7bTEhHgpErKiRjE1ega+H6pcpJsNLFB0CjQseujAHrA=
   udp: true
-- name: ProxyRift 115
-  type: ss
-  server: 129.146.73.150
-  port: 50356
-  cipher: 2022-blake3-chacha20-poly1305
-  password: d5GvsVFuKl5uxVOEvXxgerOWX5onj0IZM3RI2i4l/hc=
-  udp: true
-- name: '🇨🇦 Канада ⚡️ #3'
+- name: '🇨🇦 Канада ⚡️ #2'
   type: ss
   server: 134.195.198.163
   port: 443
   cipher: chacha20-ietf-poly1305
   password: PmCqK98WqhSC
   udp: true
+- name: 🇺🇸
+  type: ss
+  server: 38.99.82.34
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: TyWIy6paiFUX
+  udp: true
 proxy-groups:
 - name: AUTO
   type: url-test
   proxies:
-  - 🌐 Freenetvt
-  - ProxyRift 115
-  - '🇨🇦 Канада ⚡️ #3'
+  - 🇺🇸 | @WhiteDNS | US1587|7.0MB/s|DNSOK|GPT⁺-NL
+  - ProxyRift 073
+  - '🇨🇦 Канада ⚡️ #2'
+  - 🇺🇸
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
