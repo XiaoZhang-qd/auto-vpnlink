@@ -1,12 +1,12 @@
 {
   "candidate_limit": 300,
-  "tested": 141,
-  "skipped": 2,
+  "tested": 65,
+  "skipped": 0,
   "healthy": 20,
-  "failed": 121,
+  "failed": 45,
   "success_target": 20,
   "target_reached": true,
-  "runner_public_ip": "172.182.195.227",
+  "runner_public_ip": "20.57.174.213",
   "allowed_types": [
     "hysteria",
     "hysteria2",
@@ -19,38 +19,11 @@
   "rounds": 2,
   "results": [
     {
-      "uri": "ss://2022-blake3-aes-256-gcm:TUBNn9B/0qyKsCHPhcDXQxk3MCEXT4P9ZfcSAKRB6ug=:hN9B4wetULypvH2TNTscpTnUiYQHRviEsv%2Bw8P56TX8=@vip12.farvyboy.ir:39182#%F0%9F%87%BA%F0%9F%87%B8%20%7C%20@WhiteDNS%20%7C%20US1587%7C7.0MB/s%7CDNSOK%7CGPT%E2%81%BA-NL",
-      "name": "🇺🇸 | @WhiteDNS | US1587|7.0MB/s|DNSOK|GPT⁺-NL",
+      "uri": "ss://2022-blake3-aes-256-gcm:cOiC+3JhAXMwdGV5exnrMSorJU0Rl5qlLCbCAuDlWY4=:HWFFJN19JkvbTKo/79AfnbRBK9uHUUaFNZJyLjEoJGs=@51.222.107.43:2083#EPODONIOS",
+      "name": "EPODONIOS",
       "type": "ss",
-      "server": "vip12.farvyboy.ir",
-      "port": 39182,
-      "ok": true,
-      "reason": "internet_stable_real_egress"
-    },
-    {
-      "uri": "ss://2022-blake3-aes-256-gcm:YWJj@1.2.3.4:8388#t",
-      "name": "t",
-      "type": "ss",
-      "server": "1.2.3.4",
-      "port": 8388,
-      "ok": false,
-      "reason": "core_not_ready"
-    },
-    {
-      "uri": "ss://2022-blake3-aes-256-gcm:fnvo82p9y4AKykZXyIFtnodFy6fQmWnVlI2SvGleOB0=@167.150.100.115:27755#%F0%9F%87%B8%F0%9F%87%ACSG_20%7C258KB%2Fs%2001",
-      "name": "🇸🇬SG_20|258KB/s 01",
-      "type": "ss",
-      "server": "167.150.100.115",
-      "port": 27755,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "ss://2022-blake3-aes-256-gcm:j4DddfVh3zON1s3Wfbmdn2WWhLCWAaOJyKqdeKvxh4A=@27.124.5.86:8388#%F0%9F%8C%90%20Freenetvt",
-      "name": "🌐 Freenetvt",
-      "type": "ss",
-      "server": "27.124.5.86",
-      "port": 8388,
+      "server": "51.222.107.43",
+      "port": 2083,
       "ok": false,
       "reason": "no_proxied_public_ip"
     },
@@ -64,109 +37,19 @@
       "reason": "no_proxied_public_ip"
     },
     {
-      "uri": "ss://2022-blake3-aes-256-gcm:sUR6Ny8Y6PSvHhl%2FDUxconwxg6VZyFdsdfaVCvEatJo%3D%3A7bTEhHgpErKiRjE1ega%2BH6pcpJsNLFB0CjQseujAHrA%3D@129.150.59.74:14384#ProxyRift%20073",
-      "name": "ProxyRift 073",
+      "uri": "ss://2022-blake3-chacha20-poly1305:0COL6OP/TQ4tD6c/hmrbec7Q61gODOEq6QnW9mrgSK4=@3.250.78.235:443#@V2rayNPVTConfig",
+      "name": "@V2rayNPVTConfig",
       "type": "ss",
-      "server": "129.150.59.74",
-      "port": 14384,
-      "ok": true,
-      "reason": "internet_stable_real_egress"
-    },
-    {
-      "uri": "ss://2022-blake3-aes-256-gcm:ynoZS0s96/u6SA%2BoLm4F6muJzowZEzo2%2B8y1DYrvwg0=:OtiC%2B0xHL9EW/ovMspidBDx7S9DlRCmtJtTgyVuUAYo=@5.230.173.148:2030#%F0%9F%87%A9%F0%9F%87%AA%20%7C%20@WhiteDNS%20%7C%20DE631%7C6.5MB/s%7CDNSOK%7CGPT%E2%81%BA-DE",
-      "name": "🇩🇪 | @WhiteDNS | DE631|6.5MB/s|DNSOK|GPT⁺-DE",
-      "type": "ss",
-      "server": "5.230.173.148",
-      "port": 2030,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "ss://2022-blake3-aes-256-gcm:ynoZS0s96/u6SA%2BoLm4F6muJzowZEzo2%2B8y1DYrvwg0=:OtiC%2B0xHL9EW/ovMspidBDx7S9DlRCmtJtTgyVuUAYo=@freeconf.topazatlas.info:2030#%F0%9F%87%A9%F0%9F%87%AA%20%7C%20@WhiteDNS%20%7C%20DE615%7C29.6MB/s%7CDNSOK%7CGPT%E2%81%BA-DE",
-      "name": "🇩🇪 | @WhiteDNS | DE615|29.6MB/s|DNSOK|GPT⁺-DE",
-      "type": "ss",
-      "server": "freeconf.topazatlas.info",
-      "port": 2030,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "ss://2022-blake3-aes-256-gcm:{key32}:psk2@1.2.3.4:8388#t",
-      "name": "t",
-      "type": "ss",
-      "server": "1.2.3.4",
-      "port": 8388,
-      "ok": false,
-      "reason": "core_not_ready"
-    },
-    {
-      "uri": "ss://2022-blake3-aes-256-gcm:{key32}@1.2.3.4:8388#t",
-      "name": "t",
-      "type": "ss",
-      "server": "1.2.3.4",
-      "port": 8388,
-      "ok": false,
-      "reason": "core_not_ready"
-    },
-    {
-      "uri": "ss://2022-blake3-chacha20-poly1305:0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=@3.254.102.136:443#🇮🇪245642",
-      "name": "🇮🇪245642",
-      "type": "ss",
-      "server": "3.254.102.136",
+      "server": "3.250.78.235",
       "port": 443,
       "ok": false,
       "reason": "no_proxied_public_ip"
     },
     {
       "uri": "ss://2022-blake3-chacha20-poly1305:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=@18.196.82.94:443#",
-      "name": "ss-12",
+      "name": "ss-4",
       "type": "ss",
       "server": "18.196.82.94",
-      "port": 443,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "ss://2022-blake3-chacha20-poly1305:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=@47.245.167.223:443#%F0%9F%8C%90%20Freenetvt",
-      "name": "🌐 Freenetvt",
-      "type": "ss",
-      "server": "47.245.167.223",
-      "port": 443,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "ss://2022-blake3-chacha20-poly1305:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=@47.254.167.157:443#%F0%9F%8C%90%20Freenetvt",
-      "name": "🌐 Freenetvt",
-      "type": "ss",
-      "server": "47.254.167.157",
-      "port": 443,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "ss://2022-blake3-chacha20-poly1305:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=@47.254.174.203:443#%F0%9F%8C%90%20Freenetvt",
-      "name": "🌐 Freenetvt",
-      "type": "ss",
-      "server": "47.254.174.203",
-      "port": 443,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "ss://2022-blake3-chacha20-poly1305:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=@8.211.53.194:443#%F0%9F%8C%90%20Freenetvt",
-      "name": "🌐 Freenetvt",
-      "type": "ss",
-      "server": "8.211.53.194",
-      "port": 443,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "ss://2022-blake3-chacha20-poly1305:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=@8.211.57.86:443#%F0%9F%8C%90%20Freenetvt",
-      "name": "🌐 Freenetvt",
-      "type": "ss",
-      "server": "8.211.57.86",
       "port": 443,
       "ok": false,
       "reason": "no_proxied_public_ip"
@@ -208,19 +91,10 @@
       "reason": "no_proxied_public_ip"
     },
     {
-      "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpQbUNxSzk4V3FoU0NAMTM0LjE5NS4xOTguMTYzOjQ0Mw==#%F0%9F%87%A8%F0%9F%87%A6%20%D0%9A%D0%B0%D0%BD%D0%B0%D0%B4%D0%B0%20%E2%9A%A1%EF%B8%8F%20%232",
-      "name": "🇨🇦 Канада ⚡️ #2",
+      "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpQbUNxSzk4V3FoU0NAMTM0LjE5NS4xOTguMTYzOjQ0Mw==#%F0%9F%87%A8%F0%9F%87%A6%20%D0%9A%D0%B0%D0%BD%D0%B0%D0%B4%D0%B0%20%E2%9A%A1%EF%B8%8F%20%231",
+      "name": "🇨🇦 Канада ⚡️ #1",
       "type": "ss",
       "server": "134.195.198.163",
-      "port": 443,
-      "ok": true,
-      "reason": "internet_stable_real_egress"
-    },
-    {
-      "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpUeVdJeTZwYWlGVVhAMzguOTkuODIuMzQ6NDQz#🇺🇸",
-      "name": "🇺🇸",
-      "type": "ss",
-      "server": "38.99.82.34",
       "port": 443,
       "ok": true,
       "reason": "internet_stable_real_egress"
@@ -235,8 +109,53 @@
       "reason": "no_proxied_public_ip"
     },
     {
+      "uri": "ss://Y2hhY2hhMjAtcG9seTEzMDU6dTE3VDNCdnBZYWFpdVcyY0BzZXJpZXMtYTItbWVjLnNhbWFuZWhoYS5jbzo0NDM=#%DA%A9%D8%A7%D9%86%D8%A7%D9%84+%3A+%40V2rayNGvpni",
+      "name": "کانال+:+@V2rayNGvpni",
+      "type": "ss",
+      "server": "series-a2-mec.samanehha.co",
+      "port": 443,
+      "ok": false,
+      "reason": "core_not_ready"
+    },
+    {
+      "uri": "ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDVANTQuMTk5LjE1LjcwOjQ0Mw==#%F0%9F%87%AF%F0%9F%87%B5_JP_%E6%97%A5%E6%9C%AC_6",
+      "name": "🇯🇵_JP_日本_6",
+      "type": "ss",
+      "server": "54.199.15.70",
+      "port": 443,
+      "ok": false,
+      "reason": "no_proxied_public_ip"
+    },
+    {
+      "uri": "ss://YWVzLTI1Ni1jZmI6cXdlclJFV1FAQEAyMjEuMTUwLjEwOS44MTo0Mjk3OA==#%F0%9F%87%B0%F0%9F%87%B7_KR_%E9%9F%A9%E5%9B%BD_10",
+      "name": "🇰🇷_KR_韩国_10",
+      "type": "ss",
+      "server": "221.150.109.81",
+      "port": 42978,
+      "ok": false,
+      "reason": "no_proxied_public_ip"
+    },
+    {
+      "uri": "ss://YWVzLTI1Ni1nY206S2l4THZLendqZWtHMDBybUAzOC4xMTAuMS4xMTE6ODAwMA==#%F0%9F%87%BA%F0%9F%87%B8_US_%E7%BE%8E%E5%9B%BD_6",
+      "name": "🇺🇸_US_美国_6",
+      "type": "ss",
+      "server": "38.110.1.111",
+      "port": 8000,
+      "ok": false,
+      "reason": "no_proxied_public_ip"
+    },
+    {
+      "uri": "ss://YWVzLTI1Ni1nY206UENubkg2U1FTbmZvUzI3QDM4LjExMC4xLjUxOjgwOTA=#%F0%9F%87%BA%F0%9F%87%B8_US_%E7%BE%8E%E5%9B%BD_1",
+      "name": "🇺🇸_US_美国_1",
+      "type": "ss",
+      "server": "38.110.1.51",
+      "port": 8090,
+      "ok": false,
+      "reason": "no_proxied_public_ip"
+    },
+    {
       "uri": "VLESS://uuid@host.com:443?security=tls",
-      "name": "vless-25",
+      "name": "vless-16",
       "type": "vless",
       "server": "host.com",
       "port": 443,
@@ -245,12 +164,21 @@
     },
     {
       "uri": "hysteria2://${config.sops.placeholder.hy2_password}@cdn.example.com:443?obfs=salamander&obfs-password=${config.sops.placeholder.hy2_obfs}&sni=cdn.example.com&alpn=h3",
-      "name": "hysteria2-26",
+      "name": "hysteria2-17",
       "type": "hysteria2",
       "server": "cdn.example.com",
       "port": 443,
       "ok": false,
       "reason": "placeholder_endpoint"
+    },
+    {
+      "uri": "hysteria2://018cf824-0dc2-4d93-90a4-9c1ae37004c0@189.74.114.211:54183?sni=volgawavegrid.top&fp=firefox&alpn=h3#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B%2ACIDR%5D",
+      "name": "🇳🇱 The Netherlands [*CIDR]",
+      "type": "hysteria2",
+      "server": "189.74.114.211",
+      "port": 54183,
+      "ok": false,
+      "reason": "no_proxied_public_ip"
     },
     {
       "uri": "hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?insecure=0#@OutlineReleasedKey",
@@ -262,53 +190,17 @@
       "reason": "internet_stable_real_egress"
     },
     {
-      "uri": "hysteria2://106a7dd1-8701-4016-82fb-eb75226390ff@img.chesslore.wiki:443?alpn=h3&fp=firefox&sni=img.chesslore.wiki#%F0%9F%87%B5%F0%9F%87%B0%20%5BHY%5D%20%D0%9F%D0%B0%D0%BA%D0%B8%D1%81%D1%82%D0%B0%D0%BD%20%236908%20%7C%20%D0%A0%D0%BE%D1%81%D0%A2%D1%83%D0%BD%D0%BD%D0%B5%D0%BB%D1%8C%20t.me%2Frjsxrd",
-      "name": "🇵🇰 [HY] Пакистан #6908 | РосТуннель t.me/rjsxrd",
+      "uri": "hysteria2://0b396097d052915ef304b40d2bda6a2d@179.254.94.184:8443?insecure=1#%40VPsave%20%231",
+      "name": "@VPsave #1",
       "type": "hysteria2",
-      "server": "img.chesslore.wiki",
-      "port": 443,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://10f02d23-1d74-4b6e-b830-815be053281d@adsgasgav.459921.xyz:8443/?insecure=1&sni=localhost#%E6%97%A5%E6%9C%AC15aws",
-      "name": "日本15aws",
-      "type": "hysteria2",
-      "server": "adsgasgav.459921.xyz",
+      "server": "179.254.94.184",
       "port": 8443,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
+      "ok": true,
+      "reason": "internet_stable_real_egress"
     },
     {
-      "uri": "hysteria2://10f02d23-1d74-4b6e-b830-815be053281d@jp03.459292.xyz:8443/?insecure=1&sni=localhost#%E6%97%A5%E6%9C%AC05aws",
-      "name": "日本05aws",
-      "type": "hysteria2",
-      "server": "jp03.459292.xyz",
-      "port": 8443,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://10f02d23-1d74-4b6e-b830-815be053281d@sg06.459292.xyz:8080/?insecure=1&sni=localhost#%E6%96%B0%E5%8A%A0%E5%9D%A106aws",
-      "name": "新加坡06aws",
-      "type": "hysteria2",
-      "server": "sg06.459292.xyz",
-      "port": 8080,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://10f02d23-1d74-4b6e-b830-815be053281d@tw3.344211.cc:30001/?insecure=1&sni=localhost#hy2%E5%8F%B0%E6%B9%BE06",
-      "name": "hy2台湾06",
-      "type": "hysteria2",
-      "server": "tw3.344211.cc",
-      "port": 30001,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://1671a252e2a97dc2bda4e515475931da@132.226.226.189:50160?insecure=1#%F0%9F%87%B0%F0%9F%87%B7%20%E9%9F%A9%E5%9B%BD%2001",
-      "name": "🇰🇷 韩国 01",
+      "uri": "hysteria2://1671a252e2a97dc2bda4e515475931da@132.226.226.189:50160?insecure=1#%F0%9F%87%B0%F0%9F%87%B7%20%E9%9F%A9%E5%9B%BD%2004",
+      "name": "🇰🇷 韩国 04",
       "type": "hysteria2",
       "server": "132.226.226.189",
       "port": 50160,
@@ -316,53 +208,26 @@
       "reason": "internet_stable_real_egress"
     },
     {
-      "uri": "hysteria2://1aa84841-8701-4700-ad46-2923dc2900d0@1jp001.459292.xyz:8443/?insecure=1&sni=localhost#%E6%97%A5%E6%9C%AC02aws",
-      "name": "日本02aws",
+      "uri": "hysteria2://1671a252e2a97dc2bda4e515475931da@132.226.226.189:50160?insecure=1&sni=www.bing.com%2Ckr%2Ckr#%F0%9F%87%B0%F0%9F%87%B7KR_18%7C627KB%2Fs%7CA004-260618",
+      "name": "🇰🇷KR_18|627KB/s|A004-260618",
       "type": "hysteria2",
-      "server": "1jp001.459292.xyz",
-      "port": 8443,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
+      "server": "132.226.226.189",
+      "port": 50160,
+      "ok": true,
+      "reason": "internet_stable_real_egress"
     },
     {
-      "uri": "hysteria2://1aa84841-8701-4700-ad46-2923dc2900d0@bibncobac.459921.xyz:30001/?insecure=1&sni=localhost#%E7%BE%8E%E5%9B%BD07aws",
-      "name": "美国07aws",
+      "uri": "hysteria2://1beb216e3f60aea9555dae60d219a5ca@152-69-231-175.liao.kdns.fr:50160?insecure=1&sni=152-69-231-175.liao.kdns.fr#%F0%9F%87%B0%F0%9F%87%B7KR_8%7C630KB%2Fs%7CB004-260618",
+      "name": "🇰🇷KR_8|630KB/s|B004-260618",
       "type": "hysteria2",
-      "server": "bibncobac.459921.xyz",
-      "port": 30001,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
+      "server": "152-69-231-175.liao.kdns.fr",
+      "port": 50160,
+      "ok": true,
+      "reason": "internet_stable_real_egress"
     },
     {
-      "uri": "hysteria2://1aa84841-8701-4700-ad46-2923dc2900d0@ncwowbwc.459921.xyz:30001/?insecure=1&sni=localhost#%E7%BE%8E%E5%9B%BD09aws",
-      "name": "美国09aws",
-      "type": "hysteria2",
-      "server": "ncwowbwc.459921.xyz",
-      "port": 30001,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://1aa84841-8701-4700-ad46-2923dc2900d0@sg08.459292.xyz:8443/?insecure=1&sni=localhost#%E6%96%B0%E5%8A%A0%E5%9D%A108aws",
-      "name": "新加坡08aws",
-      "type": "hysteria2",
-      "server": "sg08.459292.xyz",
-      "port": 8443,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://1aa84841-8701-4700-ad46-2923dc2900d0@tw5.459921.xyz:30001/?insecure=1&sni=localhost#hy2%E5%8F%B0%E6%B9%BE03",
-      "name": "hy2台湾03",
-      "type": "hysteria2",
-      "server": "tw5.459921.xyz",
-      "port": 30001,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://1beb216e3f60aea9555dae60d219a5ca@152.69.231.175:50160?insecure=1&sni=152.69.231.175#%F0%9F%87%B0%F0%9F%87%B7KR_30%7C610KB%2Fs%7CB004-260618",
-      "name": "🇰🇷KR_30|610KB/s|B004-260618",
+      "uri": "hysteria2://1beb216e3f60aea9555dae60d219a5ca@152.69.231.175:50160?insecure=1&sni=off%2Ckr#%F0%9F%87%B0%F0%9F%87%B7KR_11%7C646KB%2Fs%7CB004-260618",
+      "name": "🇰🇷KR_11|646KB/s|B004-260618",
       "type": "hysteria2",
       "server": "152.69.231.175",
       "port": 50160,
@@ -370,166 +235,121 @@
       "reason": "internet_stable_real_egress"
     },
     {
-      "uri": "hysteria2://1c74e77e-2a82-4932-8a08-429951c0df7c@898ca7c3.459292.xyz:8443/?insecure=1&sni=localhost#%E6%97%A5%E6%9C%AC09aws",
-      "name": "日本09aws",
+      "uri": "hysteria2://2WfsTR3PvPGMllVw6fhDy9CHEr9T3ciH7a7W8g@89.111.141.132:9445?sni=aiapi.aiagenfordocru.ru#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D",
+      "name": "🇵🇱 Poland | 🌐 [*CIDR]",
       "type": "hysteria2",
-      "server": "898ca7c3.459292.xyz",
-      "port": 8443,
+      "server": "89.111.141.132",
+      "port": 9445,
       "ok": false,
       "reason": "no_proxied_public_ip"
     },
     {
-      "uri": "hysteria2://1c74e77e-2a82-4932-8a08-429951c0df7c@hyfnjp01.459292.xyz:8443/?insecure=1&sni=localhost#%E6%97%A5%E6%9C%AC06aws",
-      "name": "日本06aws",
+      "uri": "hysteria2://432a6c28-d3f3-4738-9324-a94141ae01f4@84.32.214.156:443/?sni=hy-lt-443.w-mebel.pro#%F0%9F%87%A7%F0%9F%87%AA%20%5BHY%5D%20%D0%91%D0%B5%D0%BB%D1%8C%D0%B3%D0%B8%D1%8F%20%236490%20%7C%20%D0%A0%D0%BE%D1%81%D0%A2%D1%83%D0%BD%D0%BD%D0%B5%D0%BB%D1%8C%20t.me%2Frjsxrd",
+      "name": "🇧🇪 [HY] Бельгия #6490 | РосТуннель t.me/rjsxrd",
       "type": "hysteria2",
-      "server": "hyfnjp01.459292.xyz",
-      "port": 8443,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://1c74e77e-2a82-4932-8a08-429951c0df7c@sg04.459292.xyz:8443/?insecure=1&sni=localhost#%E6%96%B0%E5%8A%A0%E5%9D%A104aws",
-      "name": "新加坡04aws",
-      "type": "hysteria2",
-      "server": "sg04.459292.xyz",
-      "port": 8443,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://1c74e77e-2a82-4932-8a08-429951c0df7c@tw1.459292.xyz:8443/?insecure=1&sni=tw1.459292.xyz#hy2%E5%8F%B0%E6%B9%BE01",
-      "name": "hy2台湾01",
-      "type": "hysteria2",
-      "server": "tw1.459292.xyz",
-      "port": 8443,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://1c74e77e-2a82-4932-8a08-429951c0df7c@vxiwjvizkhv.459921.xyz:30001/?insecure=1&sni=localhost#%E7%BE%8E%E5%9B%BD12aws",
-      "name": "美国12aws",
-      "type": "hysteria2",
-      "server": "vxiwjvizkhv.459921.xyz",
-      "port": 30001,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://29794dae-06ca-4b62-94f2-220b5858d39b@jp-tyo-dc28-002.node.valaccess.com:443/?sni=na.node.valaccess.com&insecure=0&obfs=salamander&obfs-password=TB3NFWHCbuXajqux&mport=20000-40000#JP-TYO-DC28-002%5BUDP%5D",
-      "name": "JP-TYO-DC28-002[UDP]",
-      "type": "hysteria2",
-      "server": "jp-tyo-dc28-002.node.valaccess.com",
+      "server": "84.32.214.156",
       "port": 443,
       "ok": false,
       "reason": "no_proxied_public_ip"
     },
     {
-      "uri": "hysteria2://29794dae-06ca-4b62-94f2-220b5858d39b@tw-tpe-dc07-004.node.valaccess.com:443/?sni=na.node.valaccess.com&insecure=0&obfs=salamander&obfs-password=TB3NFWHCbuXajqux&mport=20000-40000#TW-TPE-DC07-004%5BUDP%5D",
-      "name": "TW-TPE-DC07-004[UDP]",
+      "uri": "hysteria2://432a6c28-d3f3-4738-9324-a94141ae01f4@84.32.23.99:443?sni=hy-direct-sg.w-mebel.pro&fp=firefox&alpn=h3#%F0%9F%87%AE%F0%9F%87%A9%20%5BHY%5D%20%D0%98%D0%BD%D0%B4%D0%BE%D0%BD%D0%B5%D0%B7%D0%B8%D1%8F%20%236499%20%7C%20%D0%A0%D0%BE%D1%81%D0%A2%D1%83%D0%BD%D0%BD%D0%B5%D0%BB%D1%8C%20t.me%2Frjsxrd",
+      "name": "🇮🇩 [HY] Индонезия #6499 | РосТуннель t.me/rjsxrd",
       "type": "hysteria2",
-      "server": "tw-tpe-dc07-004.node.valaccess.com",
+      "server": "84.32.23.99",
       "port": 443,
       "ok": false,
       "reason": "no_proxied_public_ip"
     },
     {
-      "uri": "hysteria2://2vwMMy8t5Sjl5lfK9dNF1OrU9d0K25V2RNWLbTKwJ6o@89.125.156.80:443/?insecure=1&sni=pixelcast.wwwinternetvideo.click#%3E%3E%40oneclickvpnkeys%3A%3ADE",
-      "name": ">>@oneclickvpnkeys::DE",
+      "uri": "hysteria2://4a82826f-1721-4d9c-b654-2515983ee729@2.26.178.42:8443?sni=dehys.federal-usa.com&alpn=h3#Бесплатный",
+      "name": "Бесплатный",
       "type": "hysteria2",
-      "server": "89.125.156.80",
-      "port": 443,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://3a2f9f47-dbd7-473d-98f9-4e918a7e1e54@adsgasgav.459921.xyz:8443/?insecure=1&sni=localhost#%E6%97%A5%E6%9C%AC15aws",
-      "name": "日本15aws",
-      "type": "hysteria2",
-      "server": "adsgasgav.459921.xyz",
+      "server": "2.26.178.42",
       "port": 8443,
       "ok": false,
       "reason": "no_proxied_public_ip"
     },
     {
-      "uri": "hysteria2://3a2f9f47-dbd7-473d-98f9-4e918a7e1e54@jp03.459292.xyz:8443/?insecure=1&sni=localhost#%E6%97%A5%E6%9C%AC05aws",
-      "name": "日本05aws",
+      "uri": "hysteria2://4cd1091c-efa7-44ef-a24d-be4c0ec63f64@46.243.233.254:20443?sni=ru.mediavitrina.com&pinSHA256=bf7bebeecc1878789d73090588553cc51b17fb3b64bcefb1a39f26426ac43281#%F0%9F%8C%80%20CYBERPORTAL%20%7C%20Extended%20WL%20%7C%20%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%2315%20t.me%2Frjsxrd",
+      "name": "🌀 CYBERPORTAL | Extended WL | 🇷🇺 Россия #15 t.me/rjsxrd",
       "type": "hysteria2",
-      "server": "jp03.459292.xyz",
-      "port": 8443,
+      "server": "46.243.233.254",
+      "port": 20443,
       "ok": false,
       "reason": "no_proxied_public_ip"
     },
     {
-      "uri": "hysteria2://3a2f9f47-dbd7-473d-98f9-4e918a7e1e54@sg06.459292.xyz:8080/?insecure=1&sni=localhost#%E6%96%B0%E5%8A%A0%E5%9D%A106aws",
-      "name": "新加坡06aws",
-      "type": "hysteria2",
-      "server": "sg06.459292.xyz",
-      "port": 8080,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://3a2f9f47-dbd7-473d-98f9-4e918a7e1e54@tw4.459921.xyz:30001/?insecure=1&sni=localhost#hy2%E5%8F%B0%E6%B9%BE05",
-      "name": "hy2台湾05",
-      "type": "hysteria2",
-      "server": "tw4.459921.xyz",
-      "port": 30001,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://3d7634af8cb2c6cb4bac1c0efad8b43d@152.67.200.82:50160?insecure=1&sni=152-67-200-82.liao.kdns.fr#%F0%9F%87%B0%F0%9F%87%B7KR_9%7C648KB%2Fs%7CA004-260618",
-      "name": "🇰🇷KR_9|648KB/s|A004-260618",
-      "type": "hysteria2",
-      "server": "152.67.200.82",
-      "port": 50160,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://432a6c28-d3f3-4738-9324-a94141ae01f4@84.32.61.195:443?sni=hy-us-102-154.w-mebel.pro&fp=firefox&alpn=h3#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%231%20%7C%20203ms%20%7C%2043.9%20Mbps",
-      "name": "🇺🇸 США #1 | 203ms | 43.9 Mbps",
-      "type": "hysteria2",
-      "server": "84.32.61.195",
-      "port": 443,
-      "ok": true,
-      "reason": "internet_stable_real_egress"
-    },
-    {
-      "uri": "hysteria2://549766c3-fa5f-471e-8031-ffc1f8d5064f@94.183.164.119:24403?sni=docs.blog-forme.ru#@V2ray_Collector",
+      "uri": "hysteria2://549766c3-fa5f-471e-8031-ffc1f8d5064f@212.34.137.105:443/?insecure=1&sni=shorts.blog-forme.ru#@V2ray_Collector",
       "name": "@V2ray_Collector",
       "type": "hysteria2",
-      "server": "94.183.164.119",
-      "port": 24403,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://6345ee32-7b62-4584-902d-07cfe588a02e@89.37.192.54:443?sni=ro-87-58-205-146.sslip.io#@V2ray_Collector",
-      "name": "@V2ray_Collector",
-      "type": "hysteria2",
-      "server": "89.37.192.54",
+      "server": "212.34.137.105",
       "port": 443,
       "ok": false,
       "reason": "no_proxied_public_ip"
     },
     {
-      "uri": "hysteria2://6f7a8009ecf6a12e10d03f9d88493c89@167.179.34.13:55443/?insecure=1&sni=gorbachev-th.kvnfreetest.uk#%3E%3E%40oneclickvpnkeys%3A%3ANL",
-      "name": ">>@oneclickvpnkeys::NL",
+      "uri": "hysteria2://54d2f622-fd71-4f5f-8813-832b68f4ca3b@104.165.205.42:8443?sni=speedtestmark.com#%F0%9F%87%B1%F0%9F%87%BB%20%D0%9B%D0%B0%D1%82%D0%B2%D0%B8%D1%8F%20t.me%2Frjsxrd",
+      "name": "🇱🇻 Латвия t.me/rjsxrd",
       "type": "hysteria2",
-      "server": "167.179.34.13",
-      "port": 55443,
+      "server": "104.165.205.42",
+      "port": 8443,
       "ok": false,
       "reason": "no_proxied_public_ip"
     },
     {
-      "uri": "hysteria2://837e9ea2-cf0b-46a1-93a8-7e25c3a4066c@150.241.94.156:443?security=tls&fm=%7B%7D&sni=argglive.auragg.org#🇩🇪%20Германия%20|%20🥭🔥",
+      "uri": "hysteria2://5f9bc9fb-5e7b-46de-b745-b30ebdf2827d@5.175.136.248:443?sni=parcelgamma.ratethatrestaurant.org&fp=firefox#Бесплатный",
+      "name": "Бесплатный",
+      "type": "hysteria2",
+      "server": "5.175.136.248",
+      "port": 443,
+      "ok": false,
+      "reason": "no_proxied_public_ip"
+    },
+    {
+      "uri": "hysteria2://653m8mmiy7048p0f@2.26.49.16:443?insecure=0&obfs=salamander&security=tls&obfs-password=3sv5vpdl9xr84lyb&sni=social.klipp.su#🇩🇪%20Германия%20|%20🥭🔥",
       "name": "🇩🇪 Германия | 🥭🔥",
       "type": "hysteria2",
-      "server": "150.241.94.156",
+      "server": "2.26.49.16",
       "port": 443,
       "ok": false,
       "reason": "no_proxied_public_ip"
+    },
+    {
+      "uri": "hysteria2://6ac6d17d-040c-4fab-940e-8f5d72c3fed6@135.126.21.107:443?headerType=none&encryption=none&sni=de2-balance.rezproffx.ru#@V2ray_Collector",
+      "name": "@V2ray_Collector",
+      "type": "hysteria2",
+      "server": "135.126.21.107",
+      "port": 443,
+      "ok": false,
+      "reason": "no_proxied_public_ip"
+    },
+    {
+      "uri": "hysteria2://78a6a052-b09d-4004-b6f0-0afcf6dba8cd@179.236.128.5:443?sni=cli3495.de2-vk6.wcloud.su#%F0%9F%87%AA%F0%9F%87%AC%20%5BHY%5D%20%D0%95%D0%B3%D0%B8%D0%BF%D0%B5%D1%82%20%236472%20%7C%20%D0%A0%D0%BE%D1%81%D0%A2%D1%83%D0%BD%D0%BD%D0%B5%D0%BB%D1%8C%20t.me%2Frjsxrd",
+      "name": "🇪🇬 [HY] Египет #6472 | РосТуннель t.me/rjsxrd",
+      "type": "hysteria2",
+      "server": "179.236.128.5",
+      "port": 443,
+      "ok": false,
+      "reason": "no_proxied_public_ip"
+    },
+    {
+      "uri": "hysteria2://7ltdv0p-ThUzWHLNKwejOnmWRVfgq7gswzL34GP_7n8@der.substituteme.space:443?security=tls&insecure=0&sni=der.substituteme.space#@OutlineReleasedKey",
+      "name": "@OutlineReleasedKey",
+      "type": "hysteria2",
+      "server": "der.substituteme.space",
+      "port": 443,
+      "ok": false,
+      "reason": "no_proxied_public_ip"
+    },
+    {
+      "uri": "hysteria2://84a506ca5aca505696a454d828420b3f@140.238.213.114:50160?insecure=1#%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%2004",
+      "name": "🇨🇭 Switzerland 04",
+      "type": "hysteria2",
+      "server": "140.238.213.114",
+      "port": 50160,
+      "ok": true,
+      "reason": "internet_stable_real_egress"
     },
     {
       "uri": "hysteria2://8bc63720-5ec8-45b5-b6a6-9a21ffb490e8@31.77.131.115:8443?fm=%7B%7D&sni=argg3.auragg.org&security=tls#🇳🇱%20Нидерланды%20|%20🥭🔥",
@@ -537,42 +357,6 @@
       "type": "hysteria2",
       "server": "31.77.131.115",
       "port": 8443,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://8d9ddfb4-7583-45b3-acf1-5343db385a38@asfdbabcwg.459921.xyz:8443/?insecure=1&sni=localhost#%E6%97%A5%E6%9C%AC18aws",
-      "name": "日本18aws",
-      "type": "hysteria2",
-      "server": "asfdbabcwg.459921.xyz",
-      "port": 8443,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://8d9ddfb4-7583-45b3-acf1-5343db385a38@jp03.459292.xyz:8443/?insecure=1&sni=localhost#%E6%97%A5%E6%9C%AC05aws",
-      "name": "日本05aws",
-      "type": "hysteria2",
-      "server": "jp03.459292.xyz",
-      "port": 8443,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://8d9ddfb4-7583-45b3-acf1-5343db385a38@sg06.459292.xyz:8080/?insecure=1&sni=localhost#%E6%96%B0%E5%8A%A0%E5%9D%A106aws",
-      "name": "新加坡06aws",
-      "type": "hysteria2",
-      "server": "sg06.459292.xyz",
-      "port": 8080,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://8d9ddfb4-7583-45b3-acf1-5343db385a38@tw4.459921.xyz:30001/?insecure=1&sni=localhost#hy2%E5%8F%B0%E6%B9%BE05",
-      "name": "hy2台湾05",
-      "type": "hysteria2",
-      "server": "tw4.459921.xyz",
-      "port": 30001,
       "ok": false,
       "reason": "no_proxied_public_ip"
     },
@@ -586,8 +370,26 @@
       "reason": "no_proxied_public_ip"
     },
     {
-      "uri": "hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.190:13337?insecure=1&sni=mother-earth.fyi#%F0%9F%87%A9%F0%9F%87%AADE_34%7C581KB%2Fs%7CM003-260806",
-      "name": "🇩🇪DE_34|581KB/s|M003-260806",
+      "uri": "hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.146:13337?insecure=1#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2002",
+      "name": "🇩🇪 Germany 02",
+      "type": "hysteria2",
+      "server": "128.254.186.146",
+      "port": 13337,
+      "ok": true,
+      "reason": "internet_stable_real_egress"
+    },
+    {
+      "uri": "hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.163:13337?insecure=1&sni=128.254.186.163#%F0%9F%87%A9%F0%9F%87%AADE_18%7C552KB%2Fs%7CA004-260618",
+      "name": "🇩🇪DE_18|552KB/s|A004-260618",
+      "type": "hysteria2",
+      "server": "128.254.186.163",
+      "port": 13337,
+      "ok": true,
+      "reason": "internet_stable_real_egress"
+    },
+    {
+      "uri": "hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.190:13337?insecure=1&sni=mother-earth.fyi#%F0%9F%87%A9%F0%9F%87%AADE_23%7C594KB%2Fs%7CM003-260806",
+      "name": "🇩🇪DE_23|594KB/s|M003-260806",
       "type": "hysteria2",
       "server": "128.254.186.190",
       "port": 13337,
@@ -595,8 +397,26 @@
       "reason": "internet_stable_real_egress"
     },
     {
-      "uri": "hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.82:13337?insecure=1&sni=127.0.0.1#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2004",
-      "name": "🇩🇪 Germany 04",
+      "uri": "hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.213:13337?insecure=1&sni=mother-earth.fyi%2523#%F0%9F%87%A9%F0%9F%87%AADE_17%7C629KB%2Fs%7CA004-260618",
+      "name": "🇩🇪DE_17|629KB/s|A004-260618",
+      "type": "hysteria2",
+      "server": "128.254.186.213",
+      "port": 13337,
+      "ok": true,
+      "reason": "internet_stable_real_egress"
+    },
+    {
+      "uri": "hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.57:13337?insecure=1&sni=mother-earth.fyi#%F0%9F%87%A9%F0%9F%87%AADE_24%7C564KB%2Fs%7CM003-260806",
+      "name": "🇩🇪DE_24|564KB/s|M003-260806",
+      "type": "hysteria2",
+      "server": "128.254.186.57",
+      "port": 13337,
+      "ok": true,
+      "reason": "internet_stable_real_egress"
+    },
+    {
+      "uri": "hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.82:13337?insecure=1&sni=128.254.186.82#%F0%9F%87%A9%F0%9F%87%AADE_11%7C575KB%2Fs%7CM003-260806",
+      "name": "🇩🇪DE_11|575KB/s|M003-260806",
       "type": "hysteria2",
       "server": "128.254.186.82",
       "port": 13337,
@@ -604,686 +424,182 @@
       "reason": "internet_stable_real_egress"
     },
     {
-      "uri": "hysteria2://96c05d38-f509-4968-8970-4a11918983ec@fi.alderfield.apruxdomain.xyz:443?security=tls&alpn=h3&insecure=0&sni=fi.alderfield.apruxdomain.xyz#@V2ray_Collector",
+      "uri": "hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@uk-tube-01.stre4m.net:13337?insecure=1&sni=uk-tube-01.stre4m.net#%F0%9F%87%A9%F0%9F%87%AADE_6%7C592KB%2Fs%7CM003-260806",
+      "name": "🇩🇪DE_6|592KB/s|M003-260806",
+      "type": "hysteria2",
+      "server": "uk-tube-01.stre4m.net",
+      "port": 13337,
+      "ok": true,
+      "reason": "internet_stable_real_egress"
+    },
+    {
+      "uri": "hysteria2://96c05d38-f509-4968-8970-4a11918983ec@ch.alderfield.apruxdomain.xyz:443?sni=ch.alderfield.apruxdomain.xyz&security=tls#@V2ray_Collector",
       "name": "@V2ray_Collector",
       "type": "hysteria2",
-      "server": "fi.alderfield.apruxdomain.xyz",
+      "server": "ch.alderfield.apruxdomain.xyz",
       "port": 443,
       "ok": false,
       "reason": "no_proxied_public_ip"
     },
     {
-      "uri": "hysteria2://BWAFlp8g53@72.56.102.31:443/?insecure=1#%3E%3E%40oneclickvpnkeys%3A%3ANL",
-      "name": ">>@oneclickvpnkeys::NL",
+      "uri": "hysteria2://96c798f6-4645-11ee-b8a1-f23c9164ca5d@479c54e2-tpneo0-u10a65-1os43.hk3.hyhuawei.com:443?sni=479c54e2-tpneo0-u10a65-1os43.hk3.hyhuawei.com#Бесплатный",
+      "name": "Бесплатный",
       "type": "hysteria2",
-      "server": "72.56.102.31",
+      "server": "479c54e2-tpneo0-u10a65-1os43.hk3.hyhuawei.com",
       "port": 443,
       "ok": false,
       "reason": "no_proxied_public_ip"
     },
     {
-      "uri": "hysteria2://FuxeHy2_2026Pass@38.207.136.9:443?insecure=1&sni=jp.fuxe-source.top#%40OutlineReleasedKey%20%231",
-      "name": "@OutlineReleasedKey #1",
+      "uri": "hysteria2://9df5fd4683520f3ca1b87bf140efd3e3@185.184.223.135:443?insecure=1&sni=185.184.223.135#%F0%9F%87%AF%F0%9F%87%B5JP_63%7C744KB%2Fs%7CA004-260618",
+      "name": "🇯🇵JP_63|744KB/s|A004-260618",
       "type": "hysteria2",
-      "server": "38.207.136.9",
-      "port": 443,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.89:443?insecure=1#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2001",
-      "name": "🇭🇰 Hong Kong 01",
-      "type": "hysteria2",
-      "server": "202.146.222.89",
+      "server": "185.184.223.135",
       "port": 443,
       "ok": true,
       "reason": "internet_stable_real_egress"
     },
     {
-      "uri": "hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-kr-003.fastervpn.world:443/?insecure=1&sni=vpn-kr-003.fastervpn.world#%3E%3E%40oneclickvpnkeys%3A%3AKR",
-      "name": ">>@oneclickvpnkeys::KR",
+      "uri": "hysteria2://BWAFlp8g53@hys28.wba-pn.ru:443?insecure=1#%40ru_hight_vpn_bot",
+      "name": "@ru_hight_vpn_bot",
       "type": "hysteria2",
-      "server": "vpn-kr-003.fastervpn.world",
+      "server": "hys28.wba-pn.ru",
       "port": 443,
       "ok": false,
       "reason": "no_proxied_public_ip"
     },
     {
-      "uri": "hysteria2://HowdyHysteria2023w0W@hysteria.udpgw.com:8443?insecure=1&obfs=salamander&obfs-password=HysteriaHowdy&sni=hysteria.udpgw.com#NL",
-      "name": "NL",
+      "uri": "hysteria2://CyG0RFxMjzs41uQD4OLuHQ%3D%3D@150.230.229.100:20000?insecure=0&sni=hy2-br2.whuiy.xyz&obfs=salamander&obfs-password=CyG0RFxMjzs41uQD4OLuHQ==#%F0%9F%87%A7%F0%9F%87%AA%20%5BHY%5D%20%D0%91%D0%B5%D0%BB%D1%8C%D0%B3%D0%B8%D1%8F%20%232280%20%7C%20%D0%A0%D0%BE%D1%81%D0%A2%D1%83%D0%BD%D0%BD%D0%B5%D0%BB%D1%8C%20t.me%2Frjsxrd",
+      "name": "🇧🇪 [HY] Бельгия #2280 | РосТуннель t.me/rjsxrd",
       "type": "hysteria2",
-      "server": "hysteria.udpgw.com",
+      "server": "150.230.229.100",
+      "port": 20000,
+      "ok": false,
+      "reason": "no_proxied_public_ip"
+    },
+    {
+      "uri": "hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@13.36.234.11:443?insecure=1#%F0%9F%87%AB%F0%9F%87%B7%20%E6%B3%95%E5%9B%BD%2003",
+      "name": "🇫🇷 法国 03",
+      "type": "hysteria2",
+      "server": "13.36.234.11",
+      "port": 443,
+      "ok": true,
+      "reason": "internet_stable_real_egress"
+    },
+    {
+      "uri": "hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@3.16.50.88:443?insecure=1&sni=3.16.50.88#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2001",
+      "name": "🇺🇸 United States 01",
+      "type": "hysteria2",
+      "server": "3.16.50.88",
+      "port": 443,
+      "ok": true,
+      "reason": "internet_stable_real_egress"
+    },
+    {
+      "uri": "hysteria2://HowdyHysteria2023w0W@51.15.19.206:8443?insecure=1&obfs=salamander&obfs-password=HysteriaHowdy&sni=sni-here.com#%F0%9F%87%B3%F0%9F%87%B1%20%7C%20%40WhiteDNS%20%7C%20NL306%7C20.1MB%2Fs%7CDNSOK%7CGPT%E2%81%BA-FR",
+      "name": "🇳🇱 | @WhiteDNS | NL306|20.1MB/s|DNSOK|GPT⁺-FR",
+      "type": "hysteria2",
+      "server": "51.15.19.206",
       "port": 8443,
       "ok": true,
       "reason": "internet_stable_real_egress"
     },
     {
-      "uri": "hysteria2://Oz_Kx9342gefwJ89x3_M9z32kzf9KJq003_s@205.237.109.162:8443/?insecure=1&sni=hopp-netherland-new.dynuddns.net#%3E%3E%40oneclickvpnkeys%3A%3ANL",
-      "name": ">>@oneclickvpnkeys::NL",
+      "uri": "hysteria2://Jz40_mIJ934vK0_k9D3jz92_Vx48q_GHa1_sz0@85.204.107.181:8080?insecure=1&sni=hopp-romania-new.roxa.org#%40ru_hight_vpn_bot",
+      "name": "@ru_hight_vpn_bot",
       "type": "hysteria2",
-      "server": "205.237.109.162",
-      "port": 8443,
+      "server": "85.204.107.181",
+      "port": 8080,
       "ok": false,
       "reason": "no_proxied_public_ip"
     },
     {
-      "uri": "hysteria2://StableInternet@us-super.accuratenetworkchecker.ir:37842?insecure=0&alpn=h3&sni=us.accuratenetworkchecker.ir&obfs=salamander&obfs-password=jf1hn2edhv06cp6p#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29",
-      "name": "🔰 @prrofile_purple (تلگرام)",
+      "uri": "hysteria2://NS7FURzCx_K7nfa50vG69q3qEUjgj5jy@143.246.139.172:3478/?sni=germanone.lahey.one#%F0%9F%87%A8%F0%9F%87%B1%20%5BHY%5D%20%D0%A7%D0%B8%D0%BB%D0%B8%20%237506%20%7C%20%D0%A0%D0%BE%D1%81%D0%A2%D1%83%D0%BD%D0%BD%D0%B5%D0%BB%D1%8C%20t.me%2Frjsxrd",
+      "name": "🇨🇱 [HY] Чили #7506 | РосТуннель t.me/rjsxrd",
       "type": "hysteria2",
-      "server": "us-super.accuratenetworkchecker.ir",
-      "port": 37842,
+      "server": "143.246.139.172",
+      "port": 3478,
       "ok": false,
       "reason": "no_proxied_public_ip"
     },
     {
-      "uri": "hysteria2://VPNJEy@[2a0f:5707:aaf1:11a6::1]:36264?sni=de2.jey.cc.cd&insecure=1&obfs=salamander&obfs-password=Telegram@vpnjey#DE",
-      "name": "DE",
+      "uri": "hysteria2://PASSWORD@fra.example.com:443?obfs=salamander&obfs-password=OBFS&sni=fra.example.com&alpn=h3",
+      "name": "hysteria2-57",
+      "type": "hysteria2",
+      "server": "fra.example.com",
+      "port": 443,
+      "ok": false,
+      "reason": "placeholder_endpoint"
+    },
+    {
+      "uri": "hysteria2://QCgqi_I4EkV8UR-OgQ_tG4EnVTEVvIyR2GgRBzrIn2s@hy2-new.aspidnet.xyz:443?obfs-password=c1b4086fea89914496c7e10967a419216566&nonce=fLqAwvwP&obfs=salamander&freeinternet=kizyak_vpn1782335286121&seq=you_are_beautiful7216&security=tls&descriptions=СвободуИнтернету713&seq=you_are_beautiful4603&sni=hy2-new.aspidnet.xyz&_t=6462b95f&descriptions=люби_себя014a40&descriptions=СвободуИнтернету842#🇷🇴%20Румыния%20|%20🥭🔥",
+      "name": "🇷🇴 Румыния | 🥭🔥",
+      "type": "hysteria2",
+      "server": "hy2-new.aspidnet.xyz",
+      "port": 443,
+      "ok": false,
+      "reason": "no_proxied_public_ip"
+    },
+    {
+      "uri": "hysteria2://Telegram@179.61.138.145:443?insecure=0&sni=de2.jey.cc.cd&obfs=salamander&obfs-password=Telegram@vpnjey#",
+      "name": "hysteria2-59",
+      "type": "hysteria2",
+      "server": "179.61.138.145",
+      "port": 443,
+      "ok": false,
+      "reason": "no_proxied_public_ip"
+    },
+    {
+      "uri": "hysteria2://VPNJEy@[2a0f:5707:aaf1:11a6::1]:5707?insecure=1&sni=de2.jey.cc.cd&obfs=salamander&obfs-password=Telegram@vpnjey#Telegram%40vpnjey%20%231",
+      "name": "Telegram@vpnjey #1",
       "type": "hysteria2",
       "server": "2a0f:5707:aaf1:11a6::1",
+      "port": 5707,
+      "ok": false,
+      "reason": "no_proxied_public_ip"
+    },
+    {
+      "uri": "hysteria2://VpNJEy@179.61.138.145:36264?insecure=1&sni=de2.jey.cc.cd&obfs=salamander&obfs-password=Telegram@vpnjey#Telegram%40vpnjey%20%234",
+      "name": "Telegram@vpnjey #4",
+      "type": "hysteria2",
+      "server": "179.61.138.145",
       "port": 36264,
       "ok": false,
       "reason": "no_proxied_public_ip"
     },
     {
-      "uri": "hysteria2://YutbgyXL1mGaSlBXDoEucWvYbrDCINgUcQ6R6_At5Pjr2xCc@go.wwwinternetvideo.click:443/?insecure=1&sni=admin.wwwinternetvideo.click#%3E%3E%40oneclickvpnkeys%3A%3APL",
-      "name": ">>@oneclickvpnkeys::PL",
+      "uri": "hysteria2://YutbgyXL1mGaSlBXDoEucWvYbrDCINgUcQ6R6_At5Pjr2xCc@45.192.12.93:443?sni=admin.wwwinternetvideo.click#%40ru_hight_vpn_bot",
+      "name": "@ru_hight_vpn_bot",
       "type": "hysteria2",
-      "server": "go.wwwinternetvideo.click",
+      "server": "45.192.12.93",
       "port": 443,
       "ok": false,
       "reason": "no_proxied_public_ip"
     },
     {
-      "uri": "hysteria2://a53c42e5-6cce-4238-b894-bf6fa67a410c@189.74.114.179:54183?sni=edge.rivenelo.top#%F0%9F%87%A7%F0%9F%87%AC%20Bulgaria%20%5B%2ACIDR%5D",
-      "name": "🇧🇬 Bulgaria [*CIDR]",
-      "type": "hysteria2",
-      "server": "189.74.114.179",
-      "port": 54183,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://b172c76d-e25a-449a-88cc-e19e0549d863@27add0b5.459921.xyz:8443/?insecure=1&sni=localhost#%E6%97%A5%E6%9C%AC07aws",
-      "name": "日本07aws",
-      "type": "hysteria2",
-      "server": "27add0b5.459921.xyz",
-      "port": 8443,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://b172c76d-e25a-449a-88cc-e19e0549d863@dbb53608.459921.xyz:8443/?insecure=1&sni=localhost#%E7%BE%8E%E5%9B%BD01aws",
-      "name": "美国01aws",
-      "type": "hysteria2",
-      "server": "dbb53608.459921.xyz",
-      "port": 8443,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://b172c76d-e25a-449a-88cc-e19e0549d863@rdfhvcabfq.459921.xyz:30001/?insecure=1&sni=localhost#%E7%BE%8E%E5%9B%BD06aws",
-      "name": "美国06aws",
-      "type": "hysteria2",
-      "server": "rdfhvcabfq.459921.xyz",
-      "port": 30001,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://b172c76d-e25a-449a-88cc-e19e0549d863@sg19.459921.xyz:8080/?insecure=1&sni=sg19.459921.xyz#%E6%96%B0%E5%8A%A0%E5%9D%A112aws",
-      "name": "新加坡12aws",
-      "type": "hysteria2",
-      "server": "sg19.459921.xyz",
-      "port": 8080,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://b172c76d-e25a-449a-88cc-e19e0549d863@us03.459292.xyz:20000/?insecure=1&sni=localhost#%E7%BE%8E%E5%9B%BD03aws",
-      "name": "美国03aws",
-      "type": "hysteria2",
-      "server": "us03.459292.xyz",
-      "port": 20000,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://b4bd0613-ff7c-4f2f-954d-185915e6ddad@5.175.249.174:35000?insecure=1&sni=api.kermanshahi.org&obfs=salamander&obfs-password=@JavidnamanIran-Javid-SHAH-KingRezaPahlavi#%40KAFING_2%20%232",
-      "name": "@KAFING_2 #2",
-      "type": "hysteria2",
-      "server": "5.175.249.174",
-      "port": 35000,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://c88aef5e-f53f-49e8-967e-dae4f4647eb2%3Ac88aef5e-f53f-49e8-967e-dae4f4647eb2@150.251.147.246:443?sni=nl.minon.pro&fp=firefox&alpn=h3#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
-      "name": "🇳🇱 The Netherlands, Amsterdam | 🌐 | [BL]",
-      "type": "hysteria2",
-      "server": "150.251.147.246",
-      "port": 443,
-      "ok": false,
-      "reason": "core_not_ready"
-    },
-    {
-      "uri": "hysteria2://capadm96216165%3AnXUv9sPkKFsDMmhZ7jbE28sw@208.69.78.217:21154?sni=vpn.local&obfs=salamander&obfs-password=mbQXP2ASuHbF6ZPq&insecure=1#%F0%9F%87%A8%F0%9F%87%AD194364%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET",
-      "name": "🇨🇭194364 | ⚡️Telegram = t.me/SOSkeyNET",
-      "type": "hysteria2",
-      "server": "208.69.78.217",
-      "port": 21154,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://ceeb8370-d87a-40c7-b8b9-566716210763@hkak3g.xn--9kqp42aims.top:20000/?insecure=0&sni=hkak3g.xn--9kqp42aims.top&obfs=salamander&obfs-password=OTA2ZjRiOGQ7MWYxNmQyZA%3D%3D&mport=20000-55000#%F0%9F%87%AD%F0%9F%87%B0%E9%A6%99%E6%B8%AF-03",
-      "name": "🇭🇰香港-03",
-      "type": "hysteria2",
-      "server": "hkak3g.xn--9kqp42aims.top",
-      "port": 20000,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://cfa36789-94aa-4c4c-ad06-ab35a8eb9312@1jp003.459292.xyz:30001/?insecure=1&sni=localhost#%E6%97%A5%E6%9C%AC01aws",
-      "name": "日本01aws",
-      "type": "hysteria2",
-      "server": "1jp003.459292.xyz",
-      "port": 30001,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://cfa36789-94aa-4c4c-ad06-ab35a8eb9312@cfus01.459292.xyz:30001/?insecure=1&sni=localhost#%E7%BE%8E%E5%9B%BD05aws",
-      "name": "美国05aws",
-      "type": "hysteria2",
-      "server": "cfus01.459292.xyz",
-      "port": 30001,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://cfa36789-94aa-4c4c-ad06-ab35a8eb9312@obqovqoqx.459921.xyz:30001/?insecure=1&sni=localhost#%E7%BE%8E%E5%9B%BD10aws",
-      "name": "美国10aws",
-      "type": "hysteria2",
-      "server": "obqovqoqx.459921.xyz",
-      "port": 30001,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://cfa36789-94aa-4c4c-ad06-ab35a8eb9312@sg09.459292.xyz:30003/?insecure=1&sni=localhost#%E6%96%B0%E5%8A%A0%E5%9D%A109aws",
-      "name": "新加坡09aws",
-      "type": "hysteria2",
-      "server": "sg09.459292.xyz",
-      "port": 30003,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://cfa36789-94aa-4c4c-ad06-ab35a8eb9312@tw5.459921.xyz:30001/?insecure=1&sni=localhost#hy2%E5%8F%B0%E6%B9%BE03",
-      "name": "hy2台湾03",
-      "type": "hysteria2",
-      "server": "tw5.459921.xyz",
-      "port": 30001,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://d4f8d5e26b@srv-a04472.21freedom.net:11592?insecure=1&security=tls&sni=srv-a04472.21freedom.net#Brasil",
-      "name": "Brasil",
-      "type": "hysteria2",
-      "server": "srv-a04472.21freedom.net",
-      "port": 11592,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://d638fdd5-4038-42f8-acea-8d7747471661@ss-jj.wjwhi90.com:19028?sni=byny.wjwhi90.com&insecure=1#%F0%9F%87%BA%F0%9F%87%B8%20%E7%BA%BD%E7%BA%A6Hy2-01",
-      "name": "🇺🇸 纽约Hy2-01",
-      "type": "hysteria2",
-      "server": "ss-jj.wjwhi90.com",
-      "port": 19028,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://df1a0967-5b79-41ec-8d12-915e9056c6e2@5e6b6eb1.459292.xyz:8443/?insecure=1&sni=localhost#%E6%97%A5%E6%9C%AC12aws",
-      "name": "日本12aws",
-      "type": "hysteria2",
-      "server": "5e6b6eb1.459292.xyz",
-      "port": 8443,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://df1a0967-5b79-41ec-8d12-915e9056c6e2@dfsbqwca.459921.xyz:8080/?insecure=1&sni=sg21.459921.xyz#%E6%96%B0%E5%8A%A0%E5%9D%A114aws",
-      "name": "新加坡14aws",
-      "type": "hysteria2",
-      "server": "dfsbqwca.459921.xyz",
-      "port": 8080,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://df1a0967-5b79-41ec-8d12-915e9056c6e2@sdfagasfe.459921.xyz:8443/?insecure=1&sni=localhost#%E6%97%A5%E6%9C%AC13aws",
-      "name": "日本13aws",
-      "type": "hysteria2",
-      "server": "sdfagasfe.459921.xyz",
-      "port": 8443,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://df1a0967-5b79-41ec-8d12-915e9056c6e2@sg21.459921.xyz:8080/?insecure=1&sni=sg21.459921.xyz#%E6%96%B0%E5%8A%A0%E5%9D%A113aws",
-      "name": "新加坡13aws",
-      "type": "hysteria2",
-      "server": "sg21.459921.xyz",
-      "port": 8080,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://df1a0967-5b79-41ec-8d12-915e9056c6e2@us04.459292.xyz:20001/?insecure=1&sni=localhost#%E7%BE%8E%E5%9B%BD04aws",
-      "name": "美国04aws",
-      "type": "hysteria2",
-      "server": "us04.459292.xyz",
-      "port": 20001,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://dongtaiwang.com@[2001:bc8:32d7:17b::13]:22000/?insecure=1&sni=www.microsoft.com#%23%EF%B8%8F%E2%83%A34@oneclickvpnkeys",
-      "name": "#️⃣4@oneclickvpnkeys",
-      "type": "hysteria2",
-      "server": "2001:bc8:32d7:17b::13",
-      "port": 22000,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://eed27b90bb03e8109a86930a70a718b9d4c04cabcc0bf1a4@173.249.207.119:443?sni=cfg.summerleaf.me#@V2ray_Collector",
-      "name": "@V2ray_Collector",
-      "type": "hysteria2",
-      "server": "173.249.207.119",
-      "port": 443,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://f959a3fc-2e55-4bde-8ed4-4fab249f8733@att-b-02.388898.xyz:31456?sni=www.bing.com&insecure=1&mport=31000-31999#%E7%BE%8E%E5%9B%BDAT%26T%E5%AE%B6%E5%AE%BD-02%E5%A5%97%E9%A4%90hy2",
-      "name": "美国AT&T家宽-02套餐hy2",
-      "type": "hysteria2",
-      "server": "att-b-02.388898.xyz",
-      "port": 31456,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://f959a3fc-2e55-4bde-8ed4-4fab249f8733@hinet30.388898.xyz:11083?sni=www.bing.com&insecure=1&pinSHA256=86266dfd82778cb4a152c62008741d296228f90b4783d5a4355d99fdc427e40e&mport=11000-11999#%5B03%5D%E5%8F%B0%E6%B9%BEhinet%E5%AE%B6%E5%AE%BD%F0%9F%87%A8%F0%9F%87%B3hy2",
-      "name": "[03]台湾hinet家宽🇨🇳hy2",
-      "type": "hysteria2",
-      "server": "hinet30.388898.xyz",
-      "port": 11083,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://fa937345-6d3e-4ff4-8127-1a836987a0db@195.63.138.212:10444/?sni=cloudehouse24.ru#@OutlineReleasedKey",
+      "uri": "hysteria2://ZdckBHkteo9SFxcbcz7dVPw1@sync.lvregina.top:34433?sni=sync.lvregina.top&insecure=1#@OutlineReleasedKey",
       "name": "@OutlineReleasedKey",
       "type": "hysteria2",
-      "server": "195.63.138.212",
-      "port": 10444,
+      "server": "sync.lvregina.top",
+      "port": 34433,
       "ok": false,
       "reason": "no_proxied_public_ip"
     },
     {
-      "uri": "hysteria2://gb%3AKeEPe6sQMHPMhcquOfu2x0nDArSinU2N@37.252.17.252:443?alpn=h3&sni=atelier.asoft.help#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B%2ACIDR%5D",
-      "name": "🇬🇧 United Kingdom [*CIDR]",
-      "type": "hysteria2",
-      "server": "37.252.17.252",
-      "port": 443,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://hy2pass@9.10.11.12:443?sni=api.push.apple.com&insecure=1&obfs=salamander&obfs-password=obfs123&mport=20000-20100#DE%20Hy2",
-      "name": "DE Hy2",
-      "type": "hysteria2",
-      "server": "9.10.11.12",
-      "port": 443,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443?insecure=1&sni=129.225.181.46%252cjp%252cjp#%F0%9F%87%AF%F0%9F%87%B5JP_74%7C815KB%2Fs%7CA004-260618",
-      "name": "🇯🇵JP_74|815KB/s|A004-260618",
-      "type": "hysteria2",
-      "server": "129.225.181.46",
-      "port": 8443,
-      "ok": true,
-      "reason": "internet_stable_real_egress"
-    },
-    {
-      "uri": "hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443?insecure=1&sni=off%252525252cjp#%F0%9F%87%AF%F0%9F%87%B5JP_4%7C808KB%2Fs%7CA004-260618",
-      "name": "🇯🇵JP_4|808KB/s|A004-260618",
-      "type": "hysteria2",
-      "server": "129.225.181.46",
-      "port": 8443,
-      "ok": true,
-      "reason": "internet_stable_real_egress"
-    },
-    {
-      "uri": "hysteria2://pass@203.0.113.10:8443?upmbps=-50&downmbps=0&sni=203.0.113.10#NegBw",
-      "name": "NegBw",
-      "type": "hysteria2",
-      "server": "203.0.113.10",
-      "port": 8443,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://qQe1z5kU8kN6SlKnDt9Ru3Qp@54.254.198.250:443?insecure=1&security=tls&sni=vpn-sg-001.fastervpn.world#%D0%A1%D0%B8%D0%BD%D0%B3%D0%B0%D0%BF%D1%83%D1%80",
-      "name": "Сингапур",
-      "type": "hysteria2",
-      "server": "54.254.198.250",
-      "port": 443,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://s0_sdK93x9wer_D02Lz9cvK3_Sa014Oakl_C2z@46.229.243.141:8080?security=tls&sni=grape-turbo-fr.roxa.org#Holanda",
-      "name": "Holanda",
-      "type": "hysteria2",
-      "server": "46.229.243.141",
-      "port": 8080,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://tok%40en@hy2.com:443/?sni=a.com&pinSHA256=deadbeef&obfs=SALAMANDER",
-      "name": "hysteria2-110",
-      "type": "hysteria2",
-      "server": "hy2.com",
-      "port": 443,
-      "ok": false,
-      "reason": "core_not_ready"
-    },
-    {
-      "uri": "hysteria2://vPNJEY@179.61.138.145:36264?insecure=1&sni=de2.jey.cc.cd&obfs=salamander&obfs-password=Telegram@vpnjey#Telegram%40vpnjey%20%236",
-      "name": "Telegram@vpnjey #6",
-      "type": "hysteria2",
-      "server": "179.61.138.145",
-      "port": 36264,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://vpNJEY@179.61.138.145:36264?insecure=1&obfs=salamander&obfs-password=Telegram%40vpnjey&sni=de2.jey.cc.cd#%F0%9F%87%A9%F0%9F%87%AADE_108%7C557KB%2Fs%7CB007-260618",
-      "name": "🇩🇪DE_108|557KB/s|B007-260618",
-      "type": "hysteria2",
-      "server": "179.61.138.145",
-      "port": 36264,
-      "ok": true,
-      "reason": "internet_stable_real_egress"
-    },
-    {
-      "uri": "hysteria2://vpn_8347589144_51_41073278@64.188.83.71:8444?sni=cf.ymni.org&fp=firefox#%F0%9F%87%A9%F0%9F%87%AA%20%5BHY%5D%20%D0%93%D0%B5%D1%80%D0%BC%D0%B0%D0%BD%D0%B8%D1%8F%20%238164%20%7C%20%D0%A0%D0%BE%D1%81%D0%A2%D1%83%D0%BD%D0%BD%D0%B5%D0%BB%D1%8C%20t.me%2Frjsxrd",
-      "name": "🇩🇪 [HY] Германия #8164 | РосТуннель t.me/rjsxrd",
-      "type": "hysteria2",
-      "server": "64.188.83.71",
-      "port": 8444,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://%s@%s?sni=%s&pinSHA256=%s&obfs=salamander&obfs-password=%s&up=100%%20Mbps&down=100%%20Mbps#Hy2",
-      "name": "Hy2",
-      "type": "hysteria2",
-      "server": "%s",
-      "port": 443,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://033dc6b532@77.232.139.128:11592/?sni=srv-8718e6.frd21.ru#@meliproxyy",
-      "name": "@meliproxyy",
-      "type": "hysteria2",
-      "server": "77.232.139.128",
-      "port": 11592,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?insecure=1&sni=171.22.183.158#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%2022",
-      "name": "🇳🇱 Netherlands 22",
-      "type": "hysteria2",
-      "server": "91.211.27.231",
-      "port": 42848,
-      "ok": true,
-      "reason": "internet_stable_real_egress"
-    },
-    {
-      "uri": "hysteria2://0b396097d052915ef304b40d2bda6a2d@179.254.94.184:8443/?insecure=1&sni=www.bing.com#ProxyRift%201716",
-      "name": "ProxyRift 1716",
-      "type": "hysteria2",
-      "server": "179.254.94.184",
-      "port": 8443,
-      "ok": true,
-      "reason": "internet_stable_real_egress"
-    },
-    {
-      "uri": "hysteria2://0debbafb-d40b-43ec-81e8-1d2566d714c1@fr3.umarketvpn.pro:443?sni=fr3.umarketvpn.pro&fp=firefox#@V2ray_Collector",
+      "uri": "hysteria2://a35c508f-4d5d-4531-842e-6e9d43c762c0@48.102.214.171:4444?security=tls&sni=fl4.edgeport.cloud#@V2ray_Collector",
       "name": "@V2ray_Collector",
       "type": "hysteria2",
-      "server": "fr3.umarketvpn.pro",
+      "server": "48.102.214.171",
+      "port": 4444,
+      "ok": false,
+      "reason": "no_proxied_public_ip"
+    },
+    {
+      "uri": "hysteria2://aa1277571258a76e3274aa6bb30e38aa@48.102.166.185:443/?obfs=salamander&obfs-password=da46afcd70aee39439c6bfdafa387235#%F0%9F%A7%AD39@oneclickvpnkeys",
+      "name": "🧭39@oneclickvpnkeys",
+      "type": "hysteria2",
+      "server": "48.102.166.185",
       "port": 443,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://10f02d23-1d74-4b6e-b830-815be053281d@5791271f.459921.xyz:8443/?insecure=1&sni=localhost#%E6%97%A5%E6%9C%AC08aws",
-      "name": "日本08aws",
-      "type": "hysteria2",
-      "server": "5791271f.459921.xyz",
-      "port": 8443,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://10f02d23-1d74-4b6e-b830-815be053281d@ababadbnnav.459921.xyz:8443/?insecure=1&sni=localhost#%E6%97%A5%E6%9C%AC16aws",
-      "name": "日本16aws",
-      "type": "hysteria2",
-      "server": "ababadbnnav.459921.xyz",
-      "port": 8443,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://10f02d23-1d74-4b6e-b830-815be053281d@dbb53608.459921.xyz:8443/?insecure=1&sni=localhost#%E7%BE%8E%E5%9B%BD01aws",
-      "name": "美国01aws",
-      "type": "hysteria2",
-      "server": "dbb53608.459921.xyz",
-      "port": 8443,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://10f02d23-1d74-4b6e-b830-815be053281d@hyfnjp01.459292.xyz:8443/?insecure=1&sni=localhost#%E6%97%A5%E6%9C%AC06aws",
-      "name": "日本06aws",
-      "type": "hysteria2",
-      "server": "hyfnjp01.459292.xyz",
-      "port": 8443,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://10f02d23-1d74-4b6e-b830-815be053281d@rdfhvcabfq.459921.xyz:30001/?insecure=1&sni=localhost#%E7%BE%8E%E5%9B%BD06aws",
-      "name": "美国06aws",
-      "type": "hysteria2",
-      "server": "rdfhvcabfq.459921.xyz",
-      "port": 30001,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://10f02d23-1d74-4b6e-b830-815be053281d@sg04.459292.xyz:8443/?insecure=1&sni=localhost#%E6%96%B0%E5%8A%A0%E5%9D%A104aws",
-      "name": "新加坡04aws",
-      "type": "hysteria2",
-      "server": "sg04.459292.xyz",
-      "port": 8443,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://10f02d23-1d74-4b6e-b830-815be053281d@sg11.459921.xyz:8080/?insecure=1&sni=sg11.459921.xyz#%E6%96%B0%E5%8A%A0%E5%9D%A111aws",
-      "name": "新加坡11aws",
-      "type": "hysteria2",
-      "server": "sg11.459921.xyz",
-      "port": 8080,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://10f02d23-1d74-4b6e-b830-815be053281d@tw1.459292.xyz:8443/?insecure=1&sni=tw1.459292.xyz#hy2%E5%8F%B0%E6%B9%BE01",
-      "name": "hy2台湾01",
-      "type": "hysteria2",
-      "server": "tw1.459292.xyz",
-      "port": 8443,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://10f02d23-1d74-4b6e-b830-815be053281d@us02.459292.xyz:8080/?insecure=1&sni=localhost#%E7%BE%8E%E5%9B%BD02aws",
-      "name": "美国02aws",
-      "type": "hysteria2",
-      "server": "us02.459292.xyz",
-      "port": 8080,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://10f02d23-1d74-4b6e-b830-815be053281d@vsdfgcasvag.459921.xyz:8443/?insecure=1&sni=localhost#%E6%97%A5%E6%9C%AC14aws",
-      "name": "日本14aws",
-      "type": "hysteria2",
-      "server": "vsdfgcasvag.459921.xyz",
-      "port": 8443,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://1671a252e2a97dc2bda4e515475931da@132.226.226.189:50160?insecure=1&sni=132.226.226.189%2Ckr#%F0%9F%87%B0%F0%9F%87%B7KR_16%7C678KB%2Fs%7CM003-260806",
-      "name": "🇰🇷KR_16|678KB/s|M003-260806",
-      "type": "hysteria2",
-      "server": "132.226.226.189",
-      "port": 50160,
-      "ok": true,
-      "reason": "internet_stable_real_egress"
-    },
-    {
-      "uri": "hysteria2://1671a252e2a97dc2bda4e515475931da@132.226.226.189:50160?insecure=1&sni=www.bing.com%2Ckr#%F0%9F%87%B0%F0%9F%87%B7KR_10%7C653KB%2Fs%7CA004-260618",
-      "name": "🇰🇷KR_10|653KB/s|A004-260618",
-      "type": "hysteria2",
-      "server": "132.226.226.189",
-      "port": 50160,
-      "ok": true,
-      "reason": "internet_stable_real_egress"
-    },
-    {
-      "uri": "hysteria2://1aa84841-8701-4700-ad46-2923dc2900d0@5791271f.459921.xyz:8443/?insecure=1&sni=localhost#%E6%97%A5%E6%9C%AC08aws",
-      "name": "日本08aws",
-      "type": "hysteria2",
-      "server": "5791271f.459921.xyz",
-      "port": 8443,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://1aa84841-8701-4700-ad46-2923dc2900d0@ababadbnnav.459921.xyz:8443/?insecure=1&sni=localhost#%E6%97%A5%E6%9C%AC16aws",
-      "name": "日本16aws",
-      "type": "hysteria2",
-      "server": "ababadbnnav.459921.xyz",
-      "port": 8443,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://1aa84841-8701-4700-ad46-2923dc2900d0@dbb53608.459921.xyz:8443/?insecure=1&sni=localhost#%E7%BE%8E%E5%9B%BD01aws",
-      "name": "美国01aws",
-      "type": "hysteria2",
-      "server": "dbb53608.459921.xyz",
-      "port": 8443,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://1aa84841-8701-4700-ad46-2923dc2900d0@hyfnjp01.459292.xyz:8443/?insecure=1&sni=localhost#%E6%97%A5%E6%9C%AC06aws",
-      "name": "日本06aws",
-      "type": "hysteria2",
-      "server": "hyfnjp01.459292.xyz",
-      "port": 8443,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://1aa84841-8701-4700-ad46-2923dc2900d0@rdfhvcabfq.459921.xyz:30001/?insecure=1&sni=localhost#%E7%BE%8E%E5%9B%BD06aws",
-      "name": "美国06aws",
-      "type": "hysteria2",
-      "server": "rdfhvcabfq.459921.xyz",
-      "port": 30001,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://1aa84841-8701-4700-ad46-2923dc2900d0@sg04.459292.xyz:8443/?insecure=1&sni=localhost#%E6%96%B0%E5%8A%A0%E5%9D%A104aws",
-      "name": "新加坡04aws",
-      "type": "hysteria2",
-      "server": "sg04.459292.xyz",
-      "port": 8443,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://1aa84841-8701-4700-ad46-2923dc2900d0@sg11.459921.xyz:8080/?insecure=1&sni=sg11.459921.xyz#%E6%96%B0%E5%8A%A0%E5%9D%A111aws",
-      "name": "新加坡11aws",
-      "type": "hysteria2",
-      "server": "sg11.459921.xyz",
-      "port": 8080,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://1aa84841-8701-4700-ad46-2923dc2900d0@tw1.459292.xyz:8443/?insecure=1&sni=tw1.459292.xyz#hy2%E5%8F%B0%E6%B9%BE01",
-      "name": "hy2台湾01",
-      "type": "hysteria2",
-      "server": "tw1.459292.xyz",
-      "port": 8443,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://1aa84841-8701-4700-ad46-2923dc2900d0@us02.459292.xyz:8080/?insecure=1&sni=localhost#%E7%BE%8E%E5%9B%BD02aws",
-      "name": "美国02aws",
-      "type": "hysteria2",
-      "server": "us02.459292.xyz",
-      "port": 8080,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://1aa84841-8701-4700-ad46-2923dc2900d0@vsdfgcasvag.459921.xyz:8443/?insecure=1&sni=localhost#%E6%97%A5%E6%9C%AC14aws",
-      "name": "日本14aws",
-      "type": "hysteria2",
-      "server": "vsdfgcasvag.459921.xyz",
-      "port": 8443,
-      "ok": false,
-      "reason": "no_proxied_public_ip"
-    },
-    {
-      "uri": "hysteria2://1beb216e3f60aea9555dae60d219a5ca@152.69.231.175:50160?insecure=1&sni=152.69.231.175%2Ckr#%F0%9F%87%B0%F0%9F%87%B7KR_29%7C609KB%2Fs%7CB004-260618",
-      "name": "🇰🇷KR_29|609KB/s|B004-260618",
-      "type": "hysteria2",
-      "server": "152.69.231.175",
-      "port": 50160,
       "ok": true,
       "reason": "internet_stable_real_egress"
     }

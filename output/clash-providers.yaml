@@ -1,7 +1,7 @@
 proxy-providers:
-  source_1:
+  source_6:
     type: http
-    url: http://101.109.119.24:80
+    url: http://101.132.249.207:8888
     interval: 86400
     health-check:
       enable: true
