@@ -3,18 +3,50 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: '🇨🇦 Канада ⚡️ #1'
+- name: '🇩🇪 Германия ⚡️ #206'
+  type: ss
+  server: 34.254.181.47
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: hybBW4Fw1GRThdekWTD3aPrrgno41Ivj6k+cjQTy8aA=
+  udp: true
+- name: '🇳🇱 [SS] Нидерланды #4031 | РосТуннель t.me/rjsxrd'
+  type: ss
+  server: 193.29.139.234
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: 4a2rfixophdjffa8KVA4Aa
+  udp: true
+- name: '🇨🇦 Канада ⚡️ #11'
   type: ss
   server: 134.195.198.163
   port: 443
   cipher: chacha20-ietf-poly1305
   password: PmCqK98WqhSC
   udp: true
+- name: 🇺🇸
+  type: ss
+  server: 38.99.82.34
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: TyWIy6paiFUX
+  udp: true
+- name: 🇯🇵 Japan 21
+  type: ss
+  server: 8.209.236.164
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
 proxy-groups:
 - name: AUTO
   type: url-test
   proxies:
-  - '🇨🇦 Канада ⚡️ #1'
+  - '🇩🇪 Германия ⚡️ #206'
+  - '🇳🇱 [SS] Нидерланды #4031 | РосТуннель t.me/rjsxrd'
+  - '🇨🇦 Канада ⚡️ #11'
+  - 🇺🇸
+  - 🇯🇵 Japan 21
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
