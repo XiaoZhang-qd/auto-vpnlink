@@ -1,14 +1,14 @@
 {
   "search_limit": 5000,
   "discovered_lines_considered": 5000,
-  "rejected_malformed": 4335,
-  "unique_candidates": 356,
+  "rejected_malformed": 4088,
+  "unique_candidates": 515,
   "protocol_candidates": {
     "vless": 1,
     "vmess": 0,
     "trojan": 0,
-    "ss": 26,
-    "hysteria2": 329,
+    "ss": 35,
+    "hysteria2": 479,
     "hysteria": 0,
     "hy2": 0,
     "tuic": 0
@@ -19,8 +19,8 @@
     "vless": 1,
     "vmess": 0,
     "trojan": 0,
-    "ss": 26,
-    "hysteria2": 273,
+    "ss": 35,
+    "hysteria2": 264,
     "hysteria": 0,
     "hy2": 0,
     "tuic": 0

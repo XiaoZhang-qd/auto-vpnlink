@@ -7,25 +7,9 @@ proxy-providers:
       enable: true
       interval: 300
       url: https://www.gstatic.com/generate_204
-  source_6:
+  source_3:
     type: http
-    url: http://101.132.249.207:3128
-    interval: 86400
-    health-check:
-      enable: true
-      interval: 300
-      url: https://www.gstatic.com/generate_204
-  source_8:
-    type: http
-    url: http://101.132.249.207:8333
-    interval: 86400
-    health-check:
-      enable: true
-      interval: 300
-      url: https://www.gstatic.com/generate_204
-  source_9:
-    type: http
-    url: http://102.223.154.177:80
+    url: http://103.120.40.122:80
     interval: 86400
     health-check:
       enable: true
