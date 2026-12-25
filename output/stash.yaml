@@ -3,114 +3,34 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇩🇪DE_13|2.7MB/s|GPT⁺|NF|0%
-  type: ss
-  server: 13.37.223.148
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
-  udp: true
-- name: 🇩🇪DE_14|1.3MB/s|GPT⁺|NF|0%
-  type: ss
-  server: 13.39.160.142
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
-  udp: true
-- name: 🇩🇪DE_15|2.2MB/s|GPT⁺|YT-US|0%
-  type: ss
-  server: 18.135.28.130
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-  udp: true
-- name: 🇩🇪DE_16|2.0MB/s|GPT⁺|NF|0%
-  type: ss
-  server: 18.170.86.246
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-  udp: true
-- name: 🇩🇪DE_18|2.2MB/s|GPT⁺|NF|0%
-  type: ss
-  server: 108.129.85.38
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: Ox0HdAq19TfZ/1hQnclFSTgdhtx96ymweZRlx08PvVE=
-  udp: true
-- name: 🇩🇪DE_9|1.3MB/s|GPT⁺|NF|0%
-  type: ss
-  server: 18.202.221.143
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: k8nJDWKBoneRFXohxyula3BsQtZYtEUfw85e/qoe0FI=
-  udp: true
-- name: 🇩🇪DE_17|2.8MB/s|GPT⁺|YT-US|NF|0%
-  type: ss
-  server: 34.241.165.3
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: wqQZDgolBor+v/q5Ylw1tyTJQqRxp5qkH+YRcZANBGI=
-  udp: true
-- name: 🇩🇪DE_21|2.5MB/s|GPT⁺|YT-US|NF|0%
-  type: ss
-  server: 108.132.9.181
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: yRGJhwkMAih3lc4UqrPrEx5tLx6FGGHRXyvQy3Vc+PM=
-  udp: true
-- name: '🇳🇱 [SS] Нидерланды #4031 | РосТуннель t.me/rjsxrd'
+- name: '🇳🇱 [SS] Нидерланды #4057 | РосТуннель t.me/rjsxrd'
   type: ss
   server: 193.29.139.234
   port: 8080
   cipher: chacha20-ietf-poly1305
   password: 4a2rfixophdjffa8KVA4Aa
   udp: true
-- name: '🇨🇦 [SS] Канада #1338 | РосТуннель t.me/rjsxrd'
+- name: '🇨🇦 Канада ⚡️ #3'
   type: ss
   server: 134.195.198.163
   port: 443
   cipher: chacha20-ietf-poly1305
   password: PmCqK98WqhSC
   udp: true
-- name: '🇳🇱 [SS] Нидерланды #4039 | РосТуннель t.me/rjsxrd'
+- name: '🇳🇱 [SS] Нидерланды #4067 | РосТуннель t.me/rjsxrd'
   type: ss
   server: 193.29.139.212
   port: 8080
   cipher: chacha20-ietf-poly1305
   password: QCXDxuDlTTMD7jtgHUjIoj
   udp: true
-- name: 🇯🇵 日本 05
-  type: ss
-  server: 8.209.253.213
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 04
-  type: ss
-  server: 8.216.15.55
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
 proxy-groups:
 - name: AUTO
   type: url-test
   proxies:
-  - 🇩🇪DE_13|2.7MB/s|GPT⁺|NF|0%
-  - 🇩🇪DE_14|1.3MB/s|GPT⁺|NF|0%
-  - 🇩🇪DE_15|2.2MB/s|GPT⁺|YT-US|0%
-  - 🇩🇪DE_16|2.0MB/s|GPT⁺|NF|0%
-  - 🇩🇪DE_18|2.2MB/s|GPT⁺|NF|0%
-  - 🇩🇪DE_9|1.3MB/s|GPT⁺|NF|0%
-  - 🇩🇪DE_17|2.8MB/s|GPT⁺|YT-US|NF|0%
-  - 🇩🇪DE_21|2.5MB/s|GPT⁺|YT-US|NF|0%
-  - '🇳🇱 [SS] Нидерланды #4031 | РосТуннель t.me/rjsxrd'
-  - '🇨🇦 [SS] Канада #1338 | РосТуннель t.me/rjsxrd'
-  - '🇳🇱 [SS] Нидерланды #4039 | РосТуннель t.me/rjsxrd'
-  - 🇯🇵 日本 05
-  - 🇯🇵 日本 04
+  - '🇳🇱 [SS] Нидерланды #4057 | РосТуннель t.me/rjsxrd'
+  - '🇨🇦 Канада ⚡️ #3'
+  - '🇳🇱 [SS] Нидерланды #4067 | РосТуннель t.me/rjsxrd'
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
