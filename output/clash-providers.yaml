@@ -1,7 +1,7 @@
 proxy-providers:
   source_1:
     type: http
-    url: http://1.54.247.252:80
+    url: http://1.1.1.1/
     interval: 86400
     health-check:
       enable: true
@@ -9,15 +9,7 @@ proxy-providers:
       url: https://www.gstatic.com/generate_204
   source_2:
     type: http
-    url: http://101.109.119.24:80
-    interval: 86400
-    health-check:
-      enable: true
-      interval: 300
-      url: https://www.gstatic.com/generate_204
-  source_3:
-    type: http
-    url: http://101.108.64.223:8080
+    url: http://101.255.166.134:80
     interval: 86400
     health-check:
       enable: true

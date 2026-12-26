@@ -3,21 +3,49 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: '🇳🇱 [SS] Нидерланды #4057 | РосТуннель t.me/rjsxrd'
+- name: SG
+  type: ss
+  server: 129.150.59.74
+  port: 14384
+  cipher: 2022-blake3-aes-256-gcm
+  password: sUR6Ny8Y6PSvHhl/DUxconwxg6VZyFdsdfaVCvEatJo=:7bTEhHgpErKiRjE1ega+H6pcpJsNLFB0CjQseujAHrA=
+  udp: true
+- name: Rose | 🇩🇪 DE | SS | 6701
+  type: ss
+  server: 47.254.143.251
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: 🌐سرور
+  type: ss
+  server: 108.129.235.95
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: C1x3Ctb6zh3a8Q4XdzzysSfljLpV53eIEn4MKj71CoQ=
+  udp: true
+- name: '🇩🇪 Германия ⚡️ #161'
+  type: ss
+  server: 3.252.124.215
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: a032LgNyaZc3DlJDZDVI3a8E91kS8M815CYFv1Z+lJM=
+  udp: true
+- name: '🇳🇱 [SS] Нидерланды #4991 | РосТуннель t.me/rjsxrd'
   type: ss
   server: 193.29.139.234
   port: 8080
   cipher: chacha20-ietf-poly1305
   password: 4a2rfixophdjffa8KVA4Aa
   udp: true
-- name: '🇨🇦 Канада ⚡️ #3'
+- name: '🇨🇦 Канада ⚡️ #5'
   type: ss
   server: 134.195.198.163
   port: 443
   cipher: chacha20-ietf-poly1305
   password: PmCqK98WqhSC
   udp: true
-- name: '🇳🇱 [SS] Нидерланды #4067 | РосТуннель t.me/rjsxrd'
+- name: '🇳🇱 [SS] Нидерланды #5006 | РосТуннель t.me/rjsxrd'
   type: ss
   server: 193.29.139.212
   port: 8080
@@ -28,9 +56,13 @@ proxy-groups:
 - name: AUTO
   type: url-test
   proxies:
-  - '🇳🇱 [SS] Нидерланды #4057 | РосТуннель t.me/rjsxrd'
-  - '🇨🇦 Канада ⚡️ #3'
-  - '🇳🇱 [SS] Нидерланды #4067 | РосТуннель t.me/rjsxrd'
+  - SG
+  - Rose | 🇩🇪 DE | SS | 6701
+  - 🌐سرور
+  - '🇩🇪 Германия ⚡️ #161'
+  - '🇳🇱 [SS] Нидерланды #4991 | РосТуннель t.me/rjsxrd'
+  - '🇨🇦 Канада ⚡️ #5'
+  - '🇳🇱 [SS] Нидерланды #5006 | РосТуннель t.me/rjsxrd'
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
